@@ -12,6 +12,7 @@ This page is the general index of the group10's project and the team.
 * [Semih Basrik](https://github.com/bounswe/bounswe2018group10/wiki/Semih-Basrik)
 * [Canberk Yıldırım](https://github.com/bounswe/bounswe2018group10/wiki/Canberk-Yıldırım)
 * [Kaan Özgen](https://github.com/bounswe/bounswe2018group10/wiki/Kaan-Ozgen)
+* [Elifnaz Utkan](https://github.com/bounswe/bounswe2018group10/wiki/Elifnaz-Utkan)
 
 ## CMPE352 Meeting Notes
 * [Meeting Note 1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-Note-1)
