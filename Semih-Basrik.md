@@ -2,5 +2,5 @@ International Olympiad in Informatics medalist, Computer Engineering student liv
 
 ## Contacts
 
-* [Personal Website](semihbasrik.com)
-* [LinkedIn](www.linkedin.com/in/semih-basrık-315158bb)
+* basriksemih@gmail.com
+* [Github](https://github.com/sbasrik)
