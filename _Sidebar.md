@@ -14,3 +14,6 @@
 
 ## CMPE352 Meeting Notes
 * [Meeting Note 1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-Note-1)
+
+## Contribution
+* [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline)
