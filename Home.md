@@ -14,7 +14,7 @@ This page is the general index of the group10's project and the team.
 + [Kaan Özgen](https://github.com/bounswe/bounswe2018group10/wiki/Kaan-Ozgen)
 + [Elifnaz Utkan](https://github.com/bounswe/bounswe2018group10/wiki/Elifnaz-Utkan)
 + [Abdüssamet Koçak](https://github.com/bounswe/bounswe2018group10/wiki/Abd%C3%BCssamet-Ko%C3%A7ak)
-+ Yaşar Alim Türkmen
++ Yaşar Alim Türkmen(https://github.com/bounswe/bounswe2018group10/wiki/Ya%C5%9Far-Alim-T%C3%BCrkmen)
 + Muhammed Emin Vergili
 
 ## CMPE352 Meeting Notes
