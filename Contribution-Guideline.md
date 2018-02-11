@@ -14,3 +14,7 @@ This is a basic guideline to contribute on this project:
     * Explain your pull request.
     * Remark the fixed issue
     * For example: ```[bugfix] Age calculation error at user_service.py fixed. Fixes #237```
+
+### Creating Issues
+* Use a short title that describes the problem
+* Try to stick to the *issue template*, provide the details of your problem. Try to make your problem as clear as possible.
