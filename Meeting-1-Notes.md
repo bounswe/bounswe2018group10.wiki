@@ -1,5 +1,5 @@
 # CMPE352 Group 10 Meeting 1 Notes
-**Date:** 2018/02/09 17:00 (GMT+3)
+**Date:** 2018/02/09 17:00  
 **Location:** New Hall Çatı
 
 ## Participants
@@ -29,7 +29,4 @@
 + Abdussamet will summarize the meeting points and decisions and write a report.
 + Emin will combine repo suggestions and reviews and write a follow-up.
 + Halil will set up Wiki homepage and leave placeholders for potential subtitles.
-+ Each member will create [their][1] individual bio page on Wiki.
-
-
-[1]: https://en.wikipedia.org/wiki/Singular_they
++ Each member will create a personal bio page on Wiki.
