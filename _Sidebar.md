@@ -11,6 +11,8 @@
 * [Kaan Özgen](https://github.com/bounswe/bounswe2018group10/wiki/Kaan-Ozgen)
 * [Elifnaz Utkan](https://github.com/bounswe/bounswe2018group10/wiki/Elifnaz-Utkan)
 * [Abdüssamet Koçak](https://github.com/bounswe/bounswe2018group10/wiki/Abd%C3%BCssamet-Ko%C3%A7ak)
+* Yaşar Alim Türkmen
+* Muhammed Emin Vergili
 
 ## CMPE352 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-1-Notes)
