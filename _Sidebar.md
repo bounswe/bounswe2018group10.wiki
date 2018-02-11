@@ -10,6 +10,7 @@
 * [Canberk Yıldırım](https://github.com/bounswe/bounswe2018group10/wiki/Canberk-Yıldırım)
 * [Kaan Özgen](https://github.com/bounswe/bounswe2018group10/wiki/Kaan-Ozgen)
 * [Elifnaz Utkan](https://github.com/bounswe/bounswe2018group10/wiki/Elifnaz-Utkan)
+* [Abdüssamet Koçak](https://github.com/bounswe/bounswe2018group10/wiki/Abd%C3%BCssamet-Ko%C3%A7ak)
 
 ## CMPE352 Meeting Notes
 * [Meeting Note 1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-Note-1)
