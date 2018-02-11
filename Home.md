@@ -18,7 +18,7 @@ This page is the general index of the group10's project and the team.
 + Muhammed Emin Vergili
 
 ## CMPE352 Meeting Notes
-+ [20180209 - Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-Note-1)
++ [20180209 - Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-1-Notes)
 
 ## Contribution
 It's the best for the team and the project to follow [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline) for further contributions.
