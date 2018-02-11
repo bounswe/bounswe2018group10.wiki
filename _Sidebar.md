@@ -13,7 +13,7 @@
 * [Abdüssamet Koçak](https://github.com/bounswe/bounswe2018group10/wiki/Abd%C3%BCssamet-Ko%C3%A7ak)
 
 ## CMPE352 Meeting Notes
-* [Meeting Note 1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-Note-1)
+* [Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-1-Notes)
 
 ## Contribution
 * [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline)
