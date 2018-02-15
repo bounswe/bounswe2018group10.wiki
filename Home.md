@@ -2,7 +2,7 @@
 This page is the general index of the group10's project and the team.
 
 ## Project
-```To be filled in later```
+```_Freelancer_```
 
 ## Team Members
 + [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
@@ -16,6 +16,9 @@ This page is the general index of the group10's project and the team.
 + [Abdüssamet Koçak](https://github.com/bounswe/bounswe2018group10/wiki/Abd%C3%BCssamet-Ko%C3%A7ak)
 + [Yaşar Alim Türkmen](https://github.com/bounswe/bounswe2018group10/wiki/Ya%C5%9Far-Alim-T%C3%BCrkmen)
 + [Muhammed Emin Vergili](https://github.com/bounswe/bounswe2018group10/wiki/Muhammed-Emin-Vergili)
+
+## Plans
+* [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
 
 ## Resources
 * [Learn Git](https://github.com/bounswe/bounswe2018group10/wiki/Learn-Git)
