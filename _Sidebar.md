@@ -14,6 +14,9 @@
 * [Yaşar Alim Türkmen](https://github.com/bounswe/bounswe2018group10/wiki/Ya%C5%9Far-Alim-T%C3%BCrkmen)
 * [Muhammed Emin Vergili](https://github.com/bounswe/bounswe2018group10/wiki/Muhammed-Emin-Vergili)
 
+## Plans
+* [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
+
 ## CMPE352 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-1-Notes)
 * [Meeting #2](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-2-Notes)
