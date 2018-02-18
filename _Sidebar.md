@@ -1,5 +1,5 @@
 ## Project
-* [Requirements](https://github.com/bounswe/bounswe2018group10/wiki/Requirements)
+* [Requirements](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements)
 
 ## Team Members
 * [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
