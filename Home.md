@@ -2,7 +2,8 @@
 This page is the general index of the group10's project and the team.
 
 ## Project
-```_Freelancer_```
+**Freelancer**: 
+Project Requirements can be accessed [here][https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements]
 
 ## Team Members
 + [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
