@@ -1,4 +1,3 @@
-# Requirements 
 (Will be updated with time)
 
 ## Functional Requirements
