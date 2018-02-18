@@ -2,7 +2,7 @@
 This page is the general index of the group10's project and the team.
 
 ## Project
-**Freelancer** 
+**Freelancer**  
 Project Requirements can be accessed [here](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements)
 
 ## Team Members
