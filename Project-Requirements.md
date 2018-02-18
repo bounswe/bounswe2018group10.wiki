@@ -29,7 +29,7 @@
 - During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
 
 #### 1.1.5 Payment Requirements
-- To protect both parties from abuse, once both parties agree on the bid, if client offered a certain amount of advance payment, that amount shall be withdrawn from the client's account and be held until both parties agree that the conditions to said payment is met, then be transferred to the freelancer's account. If any event occurs such that the contract is cancelled, the withdrawn amount will be returned back to the client.
+- To protect both parties from abuse, once both parties agree on the bid, if client offered a certain amount of advance payment, that amount shall be withdrawn from the client's account and be held until both parties agree that the conditions to said payment is met, then be transferred to the freelancer's account. If any event occurs such that the contract is cancelled, the withdrawn amount shall be returned back to the client.
 - A variety of payment options shall be offered to the client, including but not limited to credit cards, cryptocurrencies, and an in-house currency.
 - An in-house currency shall be implemented for certain operations such as promoting posts, profiles and account upgrades for certain premium features.
 
@@ -90,6 +90,6 @@
 - The service shall comply with [Web Content Accessibility Guidelines][1] proposed by W3C.
 
 ### 2.6. 3rd Party Service Integration Requirements
-- A list of services will be supported for OAuth 2.0 Authentication to simplify login and register routines as much as possible. This list includes but not limited to Google, Facebook, Linkedin, Github, Behance.
+- A list of services shall be supported for OAuth 2.0 Authentication to simplify login and register routines as much as possible. This list includes but not limited to Google, Facebook, Linkedin, Github, Behance.
 
 [1]: https://www.w3.org/WAI/intro/wcag
