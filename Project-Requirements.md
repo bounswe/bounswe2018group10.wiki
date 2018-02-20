@@ -1,5 +1,15 @@
 # Project Requirements
 
+## Glossary
+* **Registered User:** A registered user is a user of a website or mobile program who has previously signed up.
+* **Guest User:** A person who visits the application or website without signing in.
+* **Freelancer:** A user who takes projects in order to make money.
+* **Client:** A user who upload projects to system in order to be done by freelancers.
+* **Bid:** Offering a particular amount of money for a project. 
+* **Rating:** An action which is done by clients and freelancers in order to evaluate both sides of the project.
+* **Comment:** Comprehensive evaluation that is done by clients and freelancers in order to give an idea to other users in the system about the client and freelancer. 
+* **Profile Page:** A page that contains various information about a freelancer.
+
 ## 1. Functional Requirements
 ### 1.1 System Requirements
 #### 1.1.1 Search Requirements
