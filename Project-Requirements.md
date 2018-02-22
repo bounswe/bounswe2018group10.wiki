@@ -10,6 +10,7 @@
 * **Comment:** Comprehensive evaluation that is done by clients and freelancers in order to give an idea to other users in the system about the client and freelancer. 
 * **Profile Page:** A page that contains various information about a freelancer.
 
+## 1. Functional Requirements
 ### 1.1 User Requirements
 
 #### 1.1.1 User Creation Requirements
