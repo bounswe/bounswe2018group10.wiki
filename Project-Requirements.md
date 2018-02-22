@@ -102,8 +102,9 @@
 ### 2.6. Annotation Requirements 
 - The system shall comply with [W3C Open Annotation Standards][2].
 
-### 2.7. Portability Requirements 
-- The system shall be correspond with Android 5.0 or upper versions (70% of android devices can be included) and web browsers.
+### 2.7. Availability Requirements 
+- The system shall be correspond with Android 5.0 or upper versions (70% of android devices can be included).
+- The system shall have a web application which supports the latest version of web browsers.
 
 
 [1]: https://www.w3.org/WAI/intro/wcag
