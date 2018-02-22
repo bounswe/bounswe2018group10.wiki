@@ -1,6 +1,7 @@
 # Project Requirements
 
 ## Glossary
+* **User:** A person who opens and uses the application or website. Can be registered or unregistered.
 * **Registered User:** A registered user is a user of a website or mobile program who has previously signed up.
 * **Guest User:** A person who visits the application or website without signing in.
 * **Freelancer:** A user who takes projects in order to make money.
@@ -14,44 +15,45 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 User Creation Requirements
-- A user shall be given option to login using their accounts to other services e.g. Google, Facebook, Linkedin, Github, Behance.
-- **A user shall be asked to create an account, or login using 3rd party services only when they want to commit to creating a project posting.**
+- Users shall be given option to login using their accounts to other services e.g. Google, Facebook, Linkedin, Github, Behance.
+- **Users shall be asked to create an account, or login using 3rd party services only when they want to commit to creating a project posting.**
 
 #### 1.1.2 Freelancer Requirements
-- A freelancer shall be able to customize their profile page, add and remove default profile segments, choose their interests and tags they want to be notified of.
-- A freelancer shall be able to add a project to their favorites.
-- A freelancer shall be able to view public profiles of other freelancers and clients
-- A freelancer shall be presented a list of recommended projects, actions of starred freelancers, clients and updates to starred tags.
-- A freelancer shall be able to integrate their account on popular portfolio services to provide up-to-date information, including but not limited to Behance, Dribbble, Github, Linkedin.
-- A freelancer shall be able to rate a project that they have completed.
-- A freelancer shall be able to pin and remove previous contracts to their account.
+* **1.1.2.1** Freelancers shall be able to edit their profile page.
+  * **1.1.2.1.1** Freelancers shall be able to add and remove default profile segments.
+  * **1.1.2.1.2** Freelancers shall be able to choose the interest areas and tags they want to be notified of.
+*  **1.1.2.2** Freelancers shall be able to add a project to their favorites.
+*  **1.1.2.3** Freelancers shall be presented a list of recommended projects, actions of starred freelancers, clients and updates to starred tags.
+* **1.1.2.4** Freelancers shall be able to integrate their account on popular portfolio services to provide up-to-date information, including but not limited to Behance, Dribbble, Github, Linkedin.
+* **1.1.2.5** Freelancers shall be able to rate a project that they have completed.
+* **1.1.2.6** Freelancers shall be able to pin and remove previous contracts to their account.
 
 #### 1.1.3 Client Requirements
-- A client shall be able to create project postings with a certain deadline, a list of tags, a budget range, and be presented a rich editor to fill in project details.
-- A client shall be able to propose a project to a certain freelancer if they choose to.
-- A client shall be able to decide on any bid placed on the project they have created.
-- A client shall be notified and warned of destructive changes if they want to change a detail of the posting.
-- A client shall be able to list and unlist a project at any time. Following these changes all participating parties shall be notified.
-- A client shall be suggested of top and rising freelancers that may be interested in their posting.
+* **1.1.3.1** Clients shall be able to create project postings with a certain deadline, a list of tags, a budget range, and be presented a rich editor to fill in project details.
+* **1.1.3.2** Clients shall be able to propose a project to a certain freelancer.
+* **1.1.3.3** Clients shall be able to decide on any bid placed on the project they have created.
+* **1.1.3.4** Clients shall be able to list and unlist a project at any time.
 
 #### 1.1.4 Feedback Requirements
-- A client shall be able to comment and post feedback on the project. This feedback shall include 5-star rating for several categories, such as process, and product, also a text input for detailed elaboration.
-- A freelancer shall be able to post feedback on the project to using 5-star rating for payment, communication, project specifications/description.
-- Both parties may be presented an checkbox to show if they both enjoyed working together and/or would want to work again.
+* **1.1.4.1** Clients shall be able to comment and post feedback on the project. This feedback shall include 5-star rating for several categories, such as process, and product, also a text input for detailed elaboration.
+* **1.1.4.2** Freelancers shall be able to post feedback on the project to using 5-star rating for payment, communication, project specifications/description.
+* **1.1.4.2** Both parties may be presented an checkbox to show if they both enjoyed working together and/or would want to work again.
 
 
 #### 1.1.5 User Profile Requirements
-- A user shall be able to pin feedbacks to top of their profile.
-- A user shall be able to see recommended projects on their profile depending on their preferences.
-- A user shall be able to enable notifications on multiple channels to get notified of messages and actions related to them.
-- A user shall be provided a selection of account recovery options in case they lose access to their account.
-- A user shall be use 2-Factor Authentication to prevent spoofing.
+* **1.1.5.1** Users shall be able to pin feedbacks to top of their profile.
+* **1.1.5.2** Users shall be able to see recommended projects on their profile depending on their preferences.
+* **1.1.5.3** Users shall be able to enable notifications on multiple channels to get notified of messages and actions related to them.
+* **1.1.5.4** Users shall be provided a selection of account recovery options in case they lose access to their account.
+* **1.1.5.5** Users shall be use 2-Factor Authentication to prevent spoofing.
 
 #### 1.1.6 Messaging Requirements
-- A client and a freelancer shall be able to communicate with each other once a bid is accepted on the project.
-- Once the project is archived messaging shall be disabled until the client wants to reopen the project for further tasks.
+* **1.1.6.1** A client and a freelancer shall be able to communicate with each other once a bid is accepted on the project.
+* **1.1.6.2** Once the project is archived messaging shall be disabled until the client wants to reopen the project for further tasks.
 
 ### 1.2 System Requirements
+
+
 #### 1.2.1 Search Requirements
 - Search engine shall support both basic text and semantic search using the keywords user has typed in.
 - A user shall be able to filter search results down to their certain categories, tags and budget range.
@@ -76,6 +78,7 @@
 
 #### 1.2.4 Recommendation Engine Requirements
 - Freelancers shall be given a recommendation of project postings that are related to their previous jobs, fields, interests and tags they prefer.
+- Clients shall be suggested of top and rising freelancers that may be interested in their posting.
 - During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
 
 #### 1.2.5 Payment Requirements
@@ -105,6 +108,7 @@
 ### 2.7. Availability Requirements 
 - The system shall be correspond with Android 5.0 or upper versions (70% of android devices can be included).
 - The system shall have a web application which supports the latest version of web browsers.
+
 
 
 [1]: https://www.w3.org/WAI/intro/wcag
