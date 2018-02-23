@@ -1,5 +1,7 @@
 International Olympiad in Informatics medalist, Computer Engineering student living in Istanbul. Sports, music, design & technology are core to my personal and professional ambitions.
 
+Check out my personal website to see what I have been doing in last a few years.
+
 ## Contacts
 
 * Email Address: basriksemih@gmail.com
