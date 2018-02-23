@@ -1,6 +1,6 @@
 International Olympiad in Informatics medalist, Computer Engineering student living in Istanbul. Sports, music, design & technology are core to my personal and professional ambitions.
 
-Check out my personal website to see what I have been doing in last a few years.
+Check out my personal website to connect and see what I have enjoyed doing in last a few years.
 
 ## Contacts
 
