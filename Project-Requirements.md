@@ -10,6 +10,7 @@
 * **Rating:** An action which is done by clients and freelancers in order to evaluate both sides of the project.
 * **Comment:** Comprehensive evaluation that is done by clients and freelancers in order to give an idea to other users in the system about the client and freelancer. 
 * **Profile Page:** A page that contains various information about a freelancer.
+* **Message System:** An embedded messaging mechanism allowing in site communication between client and freelancer.
 
 ## 1. Functional Requirements
 ### 1.1 User Requirements
