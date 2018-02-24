@@ -49,8 +49,8 @@
 * **1.1.5.5** Users shall be use 2-Factor Authentication to prevent spoofing.
 
 #### 1.1.6 Messaging Requirements
-* **1.1.6.1** A client and a freelancer shall be able to communicate with each other once a bid is accepted on the project.
-* **1.1.6.2** Once the project is archived messaging shall be disabled until the client wants to reopen the project for further tasks.
+* **1.1.6.1** A client and a freelancer shall be able to communicate with each other through message system once a bid is accepted on the project.
+* **1.1.6.2** Once the project is archived messaging system shall be disabled for that project until the client wants to reopen the project for further tasks.
 
 ### 1.2 System Requirements
 
