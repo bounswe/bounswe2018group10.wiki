@@ -11,6 +11,7 @@
 * **Comment:** Comprehensive evaluation that is done by clients and freelancers in order to give an idea to other users in the system about the client and freelancer. 
 * **Profile Page:** A page that contains various information about a freelancer.
 * **Message System:** An embedded messaging mechanism allowing in site communication between client and freelancer.
+* **Tag: ** User-defined string which can be used to identify project or search for semantically related projects
 
 ## 1. Functional Requirements
 ### 1.1 User Requirements
@@ -46,20 +47,20 @@
 * **1.1.5.2** Users shall be able to see recommended projects on their profile depending on their preferences.
 * **1.1.5.3** Users shall be able to enable notifications on multiple channels to get notified of messages and actions related to them.
 * **1.1.5.4** Users shall be provided a selection of account recovery options in case they lose access to their account.
-* **1.1.5.5** Users shall be use 2-Factor Authentication to prevent spoofing.
+* **1.1.5.5** Users shall use 2-Factor Authentication to prevent spoofing.
 
 #### 1.1.6 Messaging Requirements
 * **1.1.6.1** A client and a freelancer shall be able to communicate with each other through message system once a bid is accepted on the project.
-* **1.1.6.2** Once the project is archived messaging system shall be disabled for that project until the client wants to reopen the project for further tasks.
+* **1.1.6.2** Once the project is archived message system shall be disabled for that project until the client wants to reopen the project for further tasks.
 
 ### 1.2 System Requirements
 
 
 #### 1.2.1 Search Requirements
 - Search engine shall support both basic text and semantic search using the keywords user has typed in.
-- A user shall be able to filter search results down to their certain categories, tags and budget range.
+- A user shall be able to filter search results down to their certain categories, tags, and budget range.
 - The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
-- Search result page URL shall be shareable and recreateable across sessions, and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
+- Search result page URL shall be shareable and recreateable across sessions and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
 - A user shall be able to save and rerun a search query and shall be given an option to be notified of any new postings that correspond to said search.
 
 
