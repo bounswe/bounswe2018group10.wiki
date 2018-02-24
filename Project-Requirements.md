@@ -38,8 +38,8 @@
 
 #### 1.1.4 Feedback Requirements
 * **1.1.4.1** Clients shall be able to comment and post feedback on the project. This feedback shall include 5-star rating for several categories, such as process, and product, also a text input for detailed elaboration.
-* **1.1.4.2** Freelancers shall be able to post feedback on the project to using 5-star rating for payment, communication, project specifications/description.
-* **1.1.4.2** Both parties may be presented an checkbox to show if they both enjoyed working together and/or would want to work again.
+* **1.1.4.2** Freelancers shall be able to post feedback on the project using 5-star rating for payment, communication, project specifications/description.
+* **1.1.4.2** Both parties may be presented a checkbox to show if they both enjoyed working together and/or would want to work again.
 
 
 #### 1.1.5 User Profile Requirements
