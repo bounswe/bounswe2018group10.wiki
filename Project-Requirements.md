@@ -92,7 +92,7 @@
 - A user shall be able to choose to login using accounts they own to popular services, such as Google, Facebook, Linkedin, Github, Behance.
 
 ### 2.2. Reliability Requirements
-- The service shall be implemented with scalability in mind. It shall be able to handle gracefully handle bursts of user activity using horizontal scaling.
+- The service shall be implemented with scalability in mind. It shall be able to gracefully handle bursts of user activity using horizontal scaling.
 
 ### 2.3. Performance Requirements
 - The service shall respond to any operation within two seconds.
