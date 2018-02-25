@@ -57,59 +57,59 @@
 
 
 #### 1.2.1 Search Requirements
-- Search engine shall support both basic text and semantic search using the keywords user has typed in.
-- A user shall be able to filter search results down to their certain categories, tags, and budget range.
-- The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
-- Search result page URL shall be shareable and recreateable across sessions and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
-- A user shall be able to save and rerun a search query and shall be given an option to be notified of any new postings that correspond to said search.
+* **1.2.1.1** Search engine shall support both basic text and semantic search using the keywords user has typed in.
+* **1.2.1.2** A user shall be able to filter search results down to their certain categories, tags, and budget range.
+* **1.2.1.3** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
+* **1.2.1.4** Search result page URL shall be shareable and recreateable across sessions and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
+* **1.2.1.5** A user shall be able to save and rerun a search query and shall be given an option to be notified of any new postings that correspond to said search.
 
 
 #### 1.2.2 Project Post Requirements
-- During post creation, a user shall be able to add/remove tags from a searchable list, which includes a list of tag recommendation based on the project title.
-- A user shall be able to pick a relevant budget range for the project from a certain list of options.
-- To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
-- While viewing the posting details, if any changes occur, the user shall be notified of the change and any action that requires complete knowledge of the project shall be disabled.
-- A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
+* **1.2.2.1** During post creation, a user shall be able to add/remove tags from a searchable list, which includes a list of tag recommendation based on the project title.
+* **1.2.2.2** A user shall be able to pick a relevant budget range for the project from a certain list of options.
+* **1.2.2.3** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
+* **1.2.2.4** While viewing the posting details, if any changes occur, the user shall be notified of the change and any action that requires complete knowledge of the project shall be disabled.
+* **1.2.2.5** A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
 
 #### 1.2.3 Bidding Requirements
-- Previous bids with their amounts and dates shall be visible to public.
-- The system shall notify the users in case of a change in the post details.
-- In case of a change to post details, the post shall be suspended temporarily to discourage malicious edits.
-- A client shall be able to contract any freelancer who placed a bid on the project.
+* **1.2.3.1** Previous bids with their amounts and dates shall be visible to public.
+* **1.2.3.2** The system shall notify the users in case of a change in the post details.
+* **1.2.3.3** In case of a change to post details, the post shall be suspended temporarily to discourage malicious edits.
+* **1.2.3.4** A client shall be able to contract any freelancer who placed a bid on the project.
 
 
 #### 1.2.4 Recommendation Engine Requirements
-- Freelancers shall be given a recommendation of project postings that are related to their previous jobs, fields, interests and tags they prefer.
-- Clients shall be suggested of top and rising freelancers that may be interested in their posting.
-- During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
+* **1.2.4.1** Freelancers shall be given a recommendation of project postings that are related to their previous jobs, fields, interests and tags they prefer.
+* **1.2.4.2** Clients shall be suggested of top and rising freelancers that may be interested in their posting.
+* **1.2.4.3** During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
 
 #### 1.2.5 Payment Requirements
-- **The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.**
-- A variety of payment options shall be offered to the client, including but not limited to credit cards, cryptocurrencies, and an in-house currency.
-- An in-house currency shall be implemented for certain operations such as promoting posts, profiles and account upgrades for certain premium features.
+* **1.2.5.1** **The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.**
+* **1.2.5.2** A variety of payment options shall be offered to the client, including but not limited to credit cards, cryptocurrencies, and an in-house currency.
+* **1.2.5.3** An in-house currency shall be implemented for certain operations such as promoting posts, profiles and account upgrades for certain premium features.
 
 ## 2. Nonfunctional Requirements
 ### 2.1. Security Requirements
-- A user shall be able to choose to login using accounts they own to popular services, such as Google, Facebook, Linkedin, Github, Behance.
+* **2.1.1** A user shall be able to choose to login using accounts they own to popular services, such as Google, Facebook, Linkedin, Github, Behance.
 
 ### 2.2. Reliability Requirements
-- The service shall be implemented with scalability in mind. It shall be able to gracefully handle bursts of user activity using horizontal scaling.
+* **2.2.1** The service shall be implemented with scalability in mind. It shall be able to gracefully handle bursts of user activity using horizontal scaling.
 
 ### 2.3. Performance Requirements
-- The service shall respond to any operation within two seconds.
+* **2.3.1** The service shall respond to any operation within two seconds.
 
 ### 2.4. Usability Requirements
-- All string templates used throughout the service shall be translatable.
+* **2.4.1** All string templates used throughout the service shall be translatable.
 
 ### 2.5. Accessibility Requirements
-- The service shall comply with [Web Content Accessibility Guidelines][1] proposed by W3C.
+* **2.5.1** The service shall comply with [Web Content Accessibility Guidelines][1] proposed by W3C.
 
 ### 2.6. Annotation Requirements 
-- The system shall comply with [W3C Open Annotation Standards][2].
+* **2.6.1** The system shall comply with [W3C Open Annotation Standards][2].
 
 ### 2.7. Availability Requirements 
-- The system shall be correspond with Android 5.0 or upper versions (70% of android devices can be included).
-- The system shall have a web application which supports the latest version of web browsers.
+* **2.7.1** The system shall be correspond with Android 5.0 or upper versions (70% of android devices can be included).
+* **2.7.2** The system shall have a web application which supports the latest version of web browsers.
 
 
 
