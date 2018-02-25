@@ -20,6 +20,7 @@ Project Requirements can be accessed [here](https://github.com/bounswe/bounswe20
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2018group10/wiki/Project-Plan)
 
 ## Resources
 * [Learn Git](https://github.com/bounswe/bounswe2018group10/wiki/Learn-Git)
