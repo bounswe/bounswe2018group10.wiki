@@ -37,17 +37,20 @@
 * **1.1.3.4** Clients shall be able to list and unlist a project at any time.
 
 #### 1.1.4 Feedback Requirements
-* **1.1.4.1** Clients shall be able to comment and post feedback on the project. This feedback shall include 5-star rating for several categories, such as process, and product, also a text input for detailed elaboration.
-* **1.1.4.2** Freelancers shall be able to post feedback on the project using 5-star rating for payment, communication, project specifications/description.
-* **1.1.4.2** Both parties may be presented a checkbox to show if they both enjoyed working together and/or would want to work again.
+* **1.1.4.1** Users shall be able to comment and post feedback on the project.
+  * **1.1.4.1.1** Clients shall be able to post feedback using 5-star rating for several categories, such as process, and product, also a text input for detailed elaboration.
+  * **1.1.4.1.2** Freelancers shall be able to post feedback using 5-star rating for payment, communication, project specifications/description.
+
 
 
 #### 1.1.5 User Profile Requirements
-* **1.1.5.1** Users shall be able to pin feedbacks to top of their profile.
-* **1.1.5.2** Users shall be able to see recommended projects on their profile depending on their preferences.
-* **1.1.5.3** Users shall be able to enable notifications on multiple channels to get notified of messages and actions related to them.
-* **1.1.5.4** Users shall be provided a selection of account recovery options in case they lose access to their account.
-* **1.1.5.5** Users shall use 2-Factor Authentication to prevent spoofing.
+* **1.1.5.1** Users shall be able to view public profiles of other freelancers and clients.
+* **1.1.5.2** Users shall be able to pin feedbacks to top of their profile.
+* **1.1.5.3** Users shall be able to see recommended projects on their profile depending on their preferences.
+* **1.1.5.4** Users shall be able to enable notifications on multiple channels to get notified of messages and actions related to them.
+* **1.1.5.5** Users shall be provided a selection of account recovery options in case they lose access to their account.
+* **1.1.5.6** Users shall use 2-Factor Authentication to prevent spoofing.
+
 
 #### 1.1.6 Messaging Requirements
 * **1.1.6.1** A client and a freelancer shall be able to communicate with each other through message system once a bid is accepted on the project.
