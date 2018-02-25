@@ -16,6 +16,7 @@
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
+* [Project Plan](https://github.com/bounswe/bounswe2018group10/wiki/Project-Plan)
 
 ## CMPE352 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-1-Notes)
