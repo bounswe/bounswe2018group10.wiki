@@ -71,7 +71,7 @@
 * **1.2.2.1** During post creation, a user shall be able to add/remove tags from a searchable list, which includes a list of tag recommendation based on the project title.
 * **1.2.2.2** A user shall be able to pick a relevant budget range for the project from a certain list of options.
 * **1.2.2.3** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
-* **1.2.2.4** While viewing the posting details, if any changes occur, the user shall be notified of the change and any action that requires complete knowledge of the project shall be disabled.
+* **1.2.2.4** While viewing the posting details, the user shall be notified of any change and any action that requires complete knowledge of the project shall be disabled.
 * **1.2.2.5** A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
 
 #### 1.2.3 Bidding Requirements
