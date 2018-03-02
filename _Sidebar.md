@@ -23,6 +23,7 @@
 * [Meeting #2](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-2-Notes)
 * [Customer Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Customer-Meeting-1-Notes)
 * [Meeting #3](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-3-Notes)
+* [Meeting #4](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-4-Notes)
 
 ## Contribution
 * [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline)
