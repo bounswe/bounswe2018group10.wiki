@@ -59,7 +59,7 @@ Having a congressman father, Susan always wanted to get involved in politics. Sh
 <img src="https://hips.hearstapps.com/esq.h-cdn.co/assets/cm/15/06/1024x537/54d46015dd1f0_-_esq-taken-de.jpg" width="360" />
 
 Liam Neeson is a recently retired professional with a very particular set of skills. He's a tired, old jagged mad who wants to stay under the radar and looking for low to moderate profile jobs that he can practice his skills with, but not really intensive that his tweaking back becomes an issue. So he's searching for a platform to market his expertise and  make some side cash while keeping himself busy.
-So he googles "\<skill\> freelance" and click on the topmost result.
+
 
 ### User Stories
 - As a professional, I can search and filter down projects to see if there are any project that requires my set of skills.
