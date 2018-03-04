@@ -1,4 +1,4 @@
-## Freelancer - [Kerim Benzemez](https://github.com/bounswe/bounswe2018group10/wiki/Personas#kerim-benzemez)
+## Freelancer - [Kerim Benzemez](https://github.com/bounswe/bounswe2018group10/wiki/Personas,-User-Stories-and-Acceptance-Criteria#kerim-benzemez)
 
 1. Kerim finds our freelancer platform using his favorite search engine.
 1. He registers to the platform by providing a username, e-mail and a password.
