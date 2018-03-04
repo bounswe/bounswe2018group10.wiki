@@ -1,1 +1,2 @@
-Project Plan can be accessed [here](https://drive.google.com/file/d/1lELbjTW7SLZRL34Ykfm8vOXuNNO91ARd/view?usp=sharing)
+
+Project Plan can be accessed [here](https://www.dropbox.com/s/eaiqb5q4vbn84bz/Freelancer-Group10.pod?dl=0)
