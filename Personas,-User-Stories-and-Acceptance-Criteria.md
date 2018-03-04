@@ -34,7 +34,7 @@ He lives in Antalya with his wife and is newlywed. He is in debt because the wed
 
 ![](https://newsroom.howard.edu/sites/newsroom.howard.edu/files/Gray_headshot.JPG.jpeg)
 
-Susan Kelso is a 22 years old from Boğaziçi University. She is interested in contemporary art, and she wants to build an art gallery.
+Susan Kelso is a 22 years old student from Boğaziçi University. She is interested in contemporary art, and she wants to build an art gallery.
 
 Having a congressman father, Susan always wanted to get involved in politics. She was very successful in her studies but later found out that politics was just not for her ... She went on a world tour and observed different cultures on her way. When she finally arrived at Istanbul, she had one thing on her mind, she was going to express her feelings via art. She created wonderful masterpieces, but had no way of sharing them. That is why Susan is looking for someone to build a website for her art gallery.
 
