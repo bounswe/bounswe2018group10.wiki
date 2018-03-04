@@ -16,3 +16,10 @@
 1. He asks his question using the messaging system.
 1. The client responds and Kerim continues the development.
 1. Kerim finishes the project. He rates his client and writes a comment about him.
+
+## Customer - Susan Kelso
+
+1. Susan ran into Freelancer Advertisement before she is about to watch one of her favourite "How it's made" videos.
+1. sdfasd
+1. asdfasdf
+
