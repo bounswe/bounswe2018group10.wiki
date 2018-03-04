@@ -4,8 +4,7 @@
 1. He registers to the platform by providing a username, e-mail and a password.
 1. The system suggests him uploading a resume and creating a profile. He uploads his resume.
 1. He enters his personal information.
-1. He wants an Android development job and starts writing android to the search bar.
-1. The search bar autosuggests "Android" tag.
+1. He wants an Android development job and starts writing android to the search bar. The search bar autosuggests "Android" tag.
 1. He clicks the tag and presses enter.
 1. He sees various jobs about Android.
 1. He selects a small project that he can do in his free time.
