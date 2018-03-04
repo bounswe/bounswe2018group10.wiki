@@ -31,8 +31,10 @@ He lives in Antalya with his wife and is newlywed. He is in debt because the wed
 ## 2) Client
 ### Persona
 #### Susan Kelso
+<p align="center">
+  <img src="https://newsroom.howard.edu/sites/newsroom.howard.edu/files/Gray_headshot.JPG.jpeg" width="250">
+</p>
 
-<img src="https://newsroom.howard.edu/sites/newsroom.howard.edu/files/Gray_headshot.JPG.jpeg" width="250">
 
 Susan Kelso is a 22 years old student from Boğaziçi University. She is interested in contemporary art, and she wants to build an art gallery.
 
