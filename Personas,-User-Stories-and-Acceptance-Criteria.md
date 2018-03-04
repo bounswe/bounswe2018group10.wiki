@@ -1,6 +1,5 @@
-# Personas
-
 ## 1) Freelancer - Kerim Benzemez
+### Persona
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1G7VY1KcxfurBkfIjaQR4SaPp-s2Vv5w2BQUaqHXtR0O1Di6m)
 
@@ -29,6 +28,7 @@ He lives in Antalya with his wife and is newlywed. He is in debt because the wed
 * I can see my message history with my client.
 
 ## 2) Client - Susan Kelso
+### Persona
 
 <img src="https://newsroom.howard.edu/sites/newsroom.howard.edu/files/Gray_headshot.JPG.jpeg" width="250">
 
@@ -54,6 +54,7 @@ Having a congressman father, Susan always wanted to get involved in politics. Sh
 * I can send messages to other users.
 
 ## 3) Guest User - Liam Neeson
+### Persona
 
 <img src="https://hips.hearstapps.com/esq.h-cdn.co/assets/cm/15/06/1024x537/54d46015dd1f0_-_esq-taken-de.jpg" width="360" />
 
