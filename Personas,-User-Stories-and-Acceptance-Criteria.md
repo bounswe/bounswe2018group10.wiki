@@ -1,6 +1,6 @@
-## 1) Freelancer
-### Persona
-#### Kerim Benzemez
+# Personas
+
+## 1) Freelancer - Kerim Benzemez
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1G7VY1KcxfurBkfIjaQR4SaPp-s2Vv5w2BQUaqHXtR0O1Di6m)
 
@@ -28,12 +28,9 @@ He lives in Antalya with his wife and is newlywed. He is in debt because the wed
 * I can send a message to my client when I am accepted for the project.
 * I can see my message history with my client.
 
-## 2) Client
-### Persona
-#### Susan Kelso
-<p align="center">
-  <img src="https://newsroom.howard.edu/sites/newsroom.howard.edu/files/Gray_headshot.JPG.jpeg" width="250">
-</p>
+## 2) Client - Susan Kelso
+
+<img src="https://newsroom.howard.edu/sites/newsroom.howard.edu/files/Gray_headshot.JPG.jpeg" width="250">
 
 
 Susan Kelso is a 22 years old student from Boğaziçi University. She is interested in contemporary art, and she wants to build an art gallery.
@@ -55,3 +52,23 @@ Having a congressman father, Susan always wanted to get involved in politics. Sh
 * I can rate the freelancer I worked with after the project ends.
 * I can add tags to my project.
 * I can send messages to other users.
+
+## 3) Guest User - Liam Neeson
+
+<img src="https://hips.hearstapps.com/esq.h-cdn.co/assets/cm/15/06/1024x537/54d46015dd1f0_-_esq-taken-de.jpg" width="360" />
+
+Liam Neeson is a recently retired professional with a very particular set of skills. He's a tired, old jagged mad who wants to stay under the radar and looking for low to moderate profile jobs that he can practice his skills with, but not really intensive that his tweaking back becomes an issue. So he's searching for a platform to market his expertise and  make some side cash while keeping himself busy.
+So he googles "\<skill\> freelance" and click on the topmost result.
+
+### User Stories
+- As a professional, I can search and filter down projects to see if there are any project that requires my set of skills.
+- As a professional, I can see curretly available and completed projects, also the profiles of freelancers (his potential competitors) and their work and references in order to estimate a rate that reflects my level of expertise and is also competitive.
+- As a professional, once a promising project catches my eye, I can register and place a bid on the project.
+
+### Acceptance Criteria
+
+- I can find the search bar directly on the screen.
+- I get offered suggestions as I start to type keywords.
+- I can filter down the search result with respect to bids, completion status and skills required.
+- I can access a breakdown of current filtered set of results, such as min/max/average/final bid, completion duration, freelancer and client satisfaction levels.
+- I can sign up to the website without having to type in my details, using 3rd party services that I already use.
