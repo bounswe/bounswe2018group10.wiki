@@ -1,18 +1,7 @@
 ## Project
 * [Requirements](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements)
-
-## Team Members
-* [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
-* [Barış Can Esmer](https://github.com/bounswe/bounswe2018group10/wiki/Bar%C4%B1%C5%9F-Can-Esmer)
-* [Ahmet Faruk Çelimli](https://github.com/bounswe/bounswe2018group10/wiki/Ahmet-Faruk-%C3%87elimli)
-* [Baran Kılıç](https://github.com/bounswe/bounswe2018group10/wiki/Baran-K%C4%B1l%C4%B1%C3%A7)
-* [Semih Basrik](https://github.com/bounswe/bounswe2018group10/wiki/Semih-Basrik)
-* [Canberk Yıldırım](https://github.com/bounswe/bounswe2018group10/wiki/Canberk-Yıldırım)
-* [Kaan Özgen](https://github.com/bounswe/bounswe2018group10/wiki/Kaan-Ozgen)
-* [Elifnaz Utkan](https://github.com/bounswe/bounswe2018group10/wiki/Elifnaz-Utkan)
-* [Abdüssamet Koçak](https://github.com/bounswe/bounswe2018group10/wiki/Abd%C3%BCssamet-Ko%C3%A7ak)
-* [Yaşar Alim Türkmen](https://github.com/bounswe/bounswe2018group10/wiki/Ya%C5%9Far-Alim-T%C3%BCrkmen)
-* [Muhammed Emin Vergili](https://github.com/bounswe/bounswe2018group10/wiki/Muhammed-Emin-Vergili)
+* [Personas, User Stories and Acceptance Criteria](https://github.com/bounswe/bounswe2018group10/wiki/Personas,-User-Stories-and-Acceptance-Criteria)
+* [User Scenarios](https://github.com/bounswe/bounswe2018group10/wiki/User-Scenarios)
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
@@ -27,3 +16,16 @@
 
 ## Contribution
 * [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline)
+
+## Team Members
+* [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
+* [Barış Can Esmer](https://github.com/bounswe/bounswe2018group10/wiki/Bar%C4%B1%C5%9F-Can-Esmer)
+* [Ahmet Faruk Çelimli](https://github.com/bounswe/bounswe2018group10/wiki/Ahmet-Faruk-%C3%87elimli)
+* [Baran Kılıç](https://github.com/bounswe/bounswe2018group10/wiki/Baran-K%C4%B1l%C4%B1%C3%A7)
+* [Semih Basrik](https://github.com/bounswe/bounswe2018group10/wiki/Semih-Basrik)
+* [Canberk Yıldırım](https://github.com/bounswe/bounswe2018group10/wiki/Canberk-Yıldırım)
+* [Kaan Özgen](https://github.com/bounswe/bounswe2018group10/wiki/Kaan-Ozgen)
+* [Elifnaz Utkan](https://github.com/bounswe/bounswe2018group10/wiki/Elifnaz-Utkan)
+* [Abdüssamet Koçak](https://github.com/bounswe/bounswe2018group10/wiki/Abd%C3%BCssamet-Ko%C3%A7ak)
+* [Yaşar Alim Türkmen](https://github.com/bounswe/bounswe2018group10/wiki/Ya%C5%9Far-Alim-T%C3%BCrkmen)
+* [Muhammed Emin Vergili](https://github.com/bounswe/bounswe2018group10/wiki/Muhammed-Emin-Vergili)
