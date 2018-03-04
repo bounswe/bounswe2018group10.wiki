@@ -37,5 +37,5 @@
 1. From the list of relevant results, he uses the sidebar to only show the completed projects. 
 1. He uses the statistics panel to get a breakdown of the results.
 1. He checks out the successful projects and the winning bids and guesses how much he should bid, should he find a good project.
-1. A project draws his attention and he decides it's a good investment of his time and decides to bid.
+1. Just as he reverts the filter, a project draws his attention and he decides it's a good investment of his time and decides to bid.
 1. He's welcomed with a registration page, but luckily he's offered an option to use Facebook to login, so he clicks on the logo to continue bidding.
