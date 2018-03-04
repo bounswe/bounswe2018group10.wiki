@@ -3,7 +3,9 @@ This page is the general index of the group10's project and the team.
 
 ## Project
 **Freelancer**  
-Project Requirements can be accessed [here](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements)
+* [Project Requirements](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements)
+* [Personas, User Stories and Acceptance Criteria](https://github.com/bounswe/bounswe2018group10/wiki/Personas,-User-Stories-and-Acceptance-Criteria)
+* [User Scenarios](https://github.com/bounswe/bounswe2018group10/wiki/User-Scenarios)
 
 ## Team Members
 + [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
