@@ -12,7 +12,7 @@
 1. He reads the project description and thinks that he can do this job. He wants to bid for the project.
 1. He enters an amount for the bid.
 1. When the bidding expires, the client chooses Kerim for the project.
-1. Kerim start developing an app for the project. He does not understand <?> about the project.
+1. Kerim start developing an app for the project. He does not understand something about the project.
 1. He asks his question using the messaging system.
 1. The client responds and Kerim continues the development.
 1. Kerim finishes the project. He rates his client and writes a comment about him.
