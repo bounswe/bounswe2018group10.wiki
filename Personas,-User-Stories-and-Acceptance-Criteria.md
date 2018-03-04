@@ -32,7 +32,7 @@ He lives in Antalya with his wife and is newlywed. He is in debt because the wed
 ### Persona
 #### Susan Kelso
 
-![](https://newsroom.howard.edu/sites/newsroom.howard.edu/files/Gray_headshot.JPG.jpeg)
+<img src="https://newsroom.howard.edu/sites/newsroom.howard.edu/files/Gray_headshot.JPG.jpeg" width="250">
 
 Susan Kelso is a 22 years old student from Boğaziçi University. She is interested in contemporary art, and she wants to build an art gallery.
 
@@ -40,7 +40,7 @@ Having a congressman father, Susan always wanted to get involved in politics. Sh
 
 ### User Stories
 
-* As a client, I want to describe my project so that other can understand clearly what I want
+* As a client, I want to describe my project so that others can understand clearly what I want
 * As a client, I want to be able to suggest my project to the developers I like
 * As a client, I can rate the freelancer after the work is completed
 
