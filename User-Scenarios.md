@@ -1,12 +1,27 @@
 ## Freelancer - [Kerim Benzemez](https://github.com/bounswe/bounswe2018group10/wiki/Personas,-User-Stories-and-Acceptance-Criteria#kerim-benzemez)
 
 1. Kerim finds our freelancer platform using his favorite search engine.
+
+    ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/1.png?raw=true)
 1. He registers to the platform by providing a username, e-mail and a password.
+
+
+    ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/2.png?raw=true)
 1. The system suggests him uploading a resume and creating a profile. He uploads his resume.
+
+    ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/3.png?raw=true)
 1. He enters his personal information.
+
+    ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/4.png?raw=true)
 1. He wants an Android development job and starts writing android to the search bar. The search bar autosuggests "Android" tag.
+
+    ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/5.png?raw=true)
 1. He clicks the tag and presses enter.
+
+    ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/6.png?raw=true)
 1. He sees various jobs about Android.
+
+    ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/7.png?raw=true)
 1. He selects a small project that he can do in his free time.
 1. He reads the project description and thinks that he can do this job. He wants to bid for the project.
 1. He enters an amount for the bid.
