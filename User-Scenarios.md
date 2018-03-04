@@ -24,6 +24,6 @@
 1. Her personal information is auto-filled by data transferred from her Facebook account. She is asked to fill basic information such as phone number if it can not be retrieved from Facebook.
 1. After completing registering she goes ahead and searches for the keyword "business website" in order to find a freelancer to set up her new art museum's official website.
 1. 5 pages of results is listed after search. Susan sorts Freelancers by decreasing rating to see who is the best.
-1. Click on the freelancer listed on the top, studies his e-portfolio and recent works and decided to email him about her project.
+1. Clicks on the freelancer listed on the top, studies his e-portfolio and recent works and decided to email him about her project.
 1. They make a deal and start working together.
 1. After the project is done, they rate each others on the platform.
