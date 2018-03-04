@@ -31,11 +31,11 @@
 ## Guest - Liam Neeson
 
 1. Mr. Neeson googles for "\<skill\> freelance" and click on the topmost result.
-- He clicks the most prominent call-to-action button on the page "Browse Projects".
-- He types in "\<skill\>", a few suggestions pop up.
-- Having no desire to continue typing, he clicks on the top suggestion.
-- From the list of relevant results, he uses the sidebar to only show the completed projects. 
-- He uses the statistics panel to get a breakdown of the results.
-- He checks out the successful projects and the winning bids and guesses how much he should bid, should he find a good project.
-- A project draws his attention and he decides it's a good investment of his time and decides to bid.
-- He's welcomed with a registration page, but luckily he's offered an option to use Facebook to login, so he clicks on the logo to continue bidding.
+1. He clicks the most prominent call-to-action button on the page "Browse Projects".
+1. He types in "\<skill\>", a few suggestions pop up.
+1. Having no desire to continue typing, he clicks on the top suggestion.
+1. From the list of relevant results, he uses the sidebar to only show the completed projects. 
+1. He uses the statistics panel to get a breakdown of the results.
+1. He checks out the successful projects and the winning bids and guesses how much he should bid, should he find a good project.
+1. A project draws his attention and he decides it's a good investment of his time and decides to bid.
+1. He's welcomed with a registration page, but luckily he's offered an option to use Facebook to login, so he clicks on the logo to continue bidding.
