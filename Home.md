@@ -34,6 +34,7 @@ This page is the general index of the group10's project and the team.
 + [2018/02/15 - Customer Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Customer-Meeting-1-Notes)
 + [2018/02/20 - Meeting #3](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-3-Notes)
 + [2018/02/27 - Meeting #4](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-4-Notes)
++ [2018/03/06 - Meeting #5](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-5-Notes-(06.03.18))
 
 ## Contribution
 It's the best for the team and the project to follow [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline) for further contributions.
