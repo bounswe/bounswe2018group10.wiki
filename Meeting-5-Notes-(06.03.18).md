@@ -28,5 +28,10 @@
 + Baran will create agenda of the next week's meeting.
 + Canberk will write and upload meeting notes of this week.
 
-
+| Who | Task | 
+| ------------- | ------------- | 
+| All team members  | Review all stuff and open an issue for a failure and assign someone | 
+| Barış | Supervise the team |
+| Baran | Create agenda for next week |
+| Canberk | Write and upload meeting notes of this week |
 
