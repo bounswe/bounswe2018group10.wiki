@@ -38,3 +38,7 @@ This page is the general index of the group10's project and the team.
 
 ## Contribution
 It's the best for the team and the project to follow [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline) for further contributions.
+
+## Extra
+Here is a funny video for badgers from badgers.
+[![badger badger badger badger](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/badgers_video.png)](https://www.youtube.com/watch?v=EIyixC9NsLI)
