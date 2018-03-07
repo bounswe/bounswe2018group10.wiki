@@ -41,4 +41,4 @@ It's the best for the team and the project to follow [Contribution Guideline](ht
 
 ## Extra
 Here is a funny video for badgers from badgers.
-[![badger badger badger badger](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/badgers_video.png)](https://www.youtube.com/watch?v=EIyixC9NsLI)
+<a href="https://www.youtube.com/watch?v=EIyixC9NsLI" target="_blank"><img src="https://github.com/bounswe/bounswe2018group10/blob/develop/resources/badgers_video.png" alt="badger badger badger badger"/></a>
