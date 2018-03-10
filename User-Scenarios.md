@@ -35,11 +35,27 @@
 
 1. Susan sees Freelancer Advertisement right before she is about to watch one of her favourite "How it's made" videos. She clicks on the add since she needs a business website for her art museum about to be opened.
 1. Checks out the website looking clean and notices SSL certificate sign on the address bar.
+
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/web_mockup_1/ssl_first_sight.png)
+
 1. Clicks on "Login" button and selects "Login with Facebook account" option.
+
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/web_mockup_1/1-Homepage.png)
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/web_mockup_1/2-Register.png)
+
 1. Her personal information is auto-filled by data transferred from her Facebook account. She is asked to fill basic information such as phone number if it can not be retrieved from Facebook.
+
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/web_mockup_1/3-User_info.png)
+
 1. After completing registering she goes ahead and searches for the keyword "business website" in order to find a freelancer to set up her new art museum's official website.
 1. 5 pages of results is listed after search. Susan sorts Freelancers by decreasing rating to see who is the best.
+
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/web_mockup_1/4-Customer_search.png)
+
 1. Clicks on the freelancer listed on the top, studies his e-portfolio and recent works and decided to email him about her project.
+
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/web_mockup_1/5-Freelancer_profile.png)
+
 1. They make a deal and start working together.
 1. After the project is done, they rate each others on the platform.
 
