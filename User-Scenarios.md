@@ -31,7 +31,7 @@
 1. The client responds and Kerim continues the development.
 1. Kerim finishes the project. He rates his client and writes a comment about him.
 
-## Customer - Susan Kelso
+## Customer - [Susan Kelso](https://github.com/bounswe/bounswe2018group10/wiki/Personas,-User-Stories-and-Acceptance-Criteria#2-client---susan-kelso)
 
 1. Susan sees Freelancer Advertisement right before she is about to watch one of her favourite "How it's made" videos. She clicks on the add since she needs a business website for her art museum about to be opened.
 1. Checks out the website looking clean and notices SSL certificate sign on the address bar.
