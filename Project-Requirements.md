@@ -87,7 +87,7 @@
 * **1.2.4.3** During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
 
 #### 1.2.5 Payment Requirements
-* **1.2.5.1** **The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.**
+* **1.2.5.1** The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.
 * **1.2.5.2** A variety of payment options shall be offered to the client, including but not limited to credit cards, cryptocurrencies, and an in-house currency.
 * **1.2.5.3** An in-house currency shall be implemented for certain operations such as promoting posts, profiles and account upgrades for certain premium features.
 
