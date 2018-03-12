@@ -1,7 +1,7 @@
 ## Project
 * [Requirements](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements)
 * [Personas, User Stories and Acceptance Criteria](https://github.com/bounswe/bounswe2018group10/wiki/Personas,-User-Stories-and-Acceptance-Criteria)
-* [User Scenarios](https://github.com/bounswe/bounswe2018group10/wiki/User-Scenarios)
+* [User Scenarios and Mockups](https://github.com/bounswe/bounswe2018group10/wiki/User-Scenarios)
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
