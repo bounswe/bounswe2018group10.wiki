@@ -39,6 +39,7 @@
 * **1.1.3.4** Clients shall be able to list and unlist a project at any time.
 * **1.1.3.5** Clients shall be able to contract any freelancer who placed a bid on the project.
 * **1.1.3.6** During post creation, clients shall be able to add/remove tags from a searchable list, which includes a list of tag recommendation based on the project title.
+* **1.1.3.7** Clients shall be able to pick a relevant budget range for the project from a certain list of options.
 
 #### 1.1.4 Feedback Requirements
 * **1.1.4.1** Users shall be able to comment and post feedback on the project.
