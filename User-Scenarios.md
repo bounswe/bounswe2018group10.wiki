@@ -11,7 +11,6 @@
     ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/1.png?raw=true)
 1. He registers to the platform by providing a username, e-mail and a password.
 
-
     ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/mockup/android_mockup/2.png?raw=true)
 1. The system suggests him uploading a resume and creating a profile. He uploads his resume.
 
@@ -73,10 +72,22 @@
 
 1. Mr. Neeson googles for "\<skill\> freelance" and click on the topmost result.
 1. He clicks the most prominent call-to-action button on the page "Browse Projects".
-1. He types in "\<skill\>", a few suggestions pop up.
-1. Having no desire to continue typing, he clicks on the top suggestion.
-1. From the list of relevant results, he uses the sidebar to only show the completed projects. 
-1. He uses the statistics panel to get a breakdown of the results.
+
+    ![](https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/mockup/web_mockup_2/1-landing.png)
+
+1. He types in "\<skill\>", a few suggestions pop up. Having no desire to continue typing, he clicks on the top suggestion.
+
+    ![](https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/mockup/web_mockup_2/2-browse.png)
+1. From the list of relevant results, he uses the sidebar to only show the completed projects, and he uses the statistics panel to get a breakdown of the results.
+
+    ![](https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/mockup/web_mockup_2/3-stats.png)
 1. He checks out the successful projects and the winning bids and guesses how much he should bid, should he find a good project.
-1. Just as he reverts the filter, a project draws his attention and he thinks it's a good investment of his time and decides to bid.
-1. He's welcomed with a registration page, but luckily he's offered an option to use Facebook to login, so he clicks on the logo to continue bidding.
+1. Just as he reverts the filter, a project draws his attention.
+
+    ![](https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/mockup/web_mockup_2/4-fresh.png)
+1. He thinks it's a good investment of his time and decides to bid.
+
+    ![](https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/mockup/web_mockup_2/5-bidding.png)
+1. He's welcomed with a registration page, but luckily he's offered an option to use Facebook to login, so he clicks on Facebook button to continue bidding.
+
+    ![](https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/mockup/web_mockup_2/6-register.png)
