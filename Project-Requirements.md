@@ -17,8 +17,8 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 User Creation Requirements
-- Users shall be given option to login using their accounts to other services e.g. Google, Facebook, Linkedin, Github, Behance.
-- **Users shall be asked to create an account, or login using 3rd party services only when they want to commit to creating a project posting.**
+* **1.1.1.1** Users shall be given option to login using their accounts to other services e.g. Google, Facebook, Linkedin, Github, Behance.
+* **1.1.1.2** Users shall be asked to create an account, or login using 3rd party services only when they want to commit to creating a project posting.
 
 #### 1.1.2 Freelancer Requirements
 * **1.1.2.1** Freelancers shall be able to edit their profile page.
@@ -29,12 +29,16 @@
 * **1.1.2.4** Freelancers shall be able to integrate their account on popular portfolio services to provide up-to-date information, including but not limited to Behance, Dribbble, Github, Linkedin.
 * **1.1.2.5** Freelancers shall be able to rate a project that they have completed.
 * **1.1.2.6** Freelancers shall be able to pin and remove previous contracts to their account.
+* **1.1.2.7** Freelancers shall be able to save and rerun a search query and shall be given an option to be notified of any new postings that correspond to said search.
+* **1.1.2.8** Freelancers shall be able to filter search results down to their certain categories, tags, and budget range.
 
 #### 1.1.3 Client Requirements
 * **1.1.3.1** Clients shall be able to create project postings with a certain deadline, a list of tags, a budget range, and be presented a rich editor to fill in project details.
 * **1.1.3.2** Clients shall be able to propose a project to a certain freelancer.
 * **1.1.3.3** Clients shall be able to decide on any bid placed on the project they have created.
 * **1.1.3.4** Clients shall be able to list and unlist a project at any time.
+* **1.1.3.5** Clients shall be able to contract any freelancer who placed a bid on the project.
+* **1.1.3.6** During post creation, clients shall be able to add/remove tags from a searchable list, which includes a list of tag recommendation based on the project title.
 
 #### 1.1.4 Feedback Requirements
 * **1.1.4.1** Users shall be able to comment and post feedback on the project.
@@ -61,24 +65,20 @@
 
 #### 1.2.1 Search Requirements
 * **1.2.1.1** Search engine shall support both basic text and semantic search using the keywords user has typed in.
-* **1.2.1.2** A user shall be able to filter search results down to their certain categories, tags, and budget range.
-* **1.2.1.3** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
-* **1.2.1.4** Search result page URL shall be shareable and recreateable across sessions and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
-* **1.2.1.5** A user shall be able to save and rerun a search query and shall be given an option to be notified of any new postings that correspond to said search.
+* **1.2.1.2** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
+* **1.2.1.3** Search result page URL shall be shareable and recreateable across sessions and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
+
 
 
 #### 1.2.2 Project Post Requirements
-* **1.2.2.1** During post creation, a user shall be able to add/remove tags from a searchable list, which includes a list of tag recommendation based on the project title.
-* **1.2.2.2** A user shall be able to pick a relevant budget range for the project from a certain list of options.
-* **1.2.2.3** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
-* **1.2.2.4** While viewing the posting details, the user shall be notified of any change and any action that requires complete knowledge of the project shall be disabled.
-* **1.2.2.5** A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
+* **1.2.2.1** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
+* **1.2.2.2** While viewing the posting details, the user shall be notified of any change and any action that requires complete knowledge of the project shall be disabled.
+* **1.2.2.3** A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
 
 #### 1.2.3 Bidding Requirements
 * **1.2.3.1** Previous bids with their amounts and dates shall be visible to public.
 * **1.2.3.2** The system shall notify the users in case of a change in the post details.
 * **1.2.3.3** In case of a change to post details, the post shall be suspended temporarily to discourage malicious edits.
-* **1.2.3.4** A client shall be able to contract any freelancer who placed a bid on the project.
 
 
 #### 1.2.4 Recommendation Engine Requirements
