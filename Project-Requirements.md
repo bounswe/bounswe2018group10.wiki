@@ -61,15 +61,12 @@
 * **1.1.6.1** A client and a freelancer shall be able to communicate with each other through message system once a bid is accepted on the project.
 * **1.1.6.2** Once the project is archived message system shall be disabled for that project until the client wants to reopen the project for further tasks.
 
+#### 1.1.7 Search Requirements
+* **1.1.7.1** Search engine shall support both basic text and semantic search using the keywords user has typed in.
+* **1.1.7.2** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
+* **1.1.7.3** Search result page URL shall be shareable and recreateable across sessions and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
+
 ### 1.2 System Requirements
-
-
-#### 1.2.1 Search Requirements
-* **1.2.1.1** Search engine shall support both basic text and semantic search using the keywords user has typed in.
-* **1.2.1.2** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
-* **1.2.1.3** Search result page URL shall be shareable and recreateable across sessions and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
-
-
 
 #### 1.2.2 Project Post Requirements
 * **1.2.2.1** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
