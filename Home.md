@@ -6,6 +6,7 @@ This page is the general index of the group10's project and the team.
 * [Project Requirements](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements)
 * [Personas, User Stories and Acceptance Criteria](https://github.com/bounswe/bounswe2018group10/wiki/Personas,-User-Stories-and-Acceptance-Criteria)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2018group10/wiki/User-Scenarios)
+* [Class Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Class-Diagrams)
 
 ## Team Members
 + [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
