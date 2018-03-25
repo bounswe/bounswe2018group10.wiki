@@ -3,3 +3,7 @@
 ## Sequence Diagram For Login Scenario
 
 ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/login.png)
+
+## Sequence Diagram For Registering
+
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/Register.png)
