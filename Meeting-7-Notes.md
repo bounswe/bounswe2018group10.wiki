@@ -1,4 +1,4 @@
-# CMPE352 Group 10 Meeting 6 Notes
+# CMPE352 Group 10 Meeting 7 Notes
 **Date:** 2018/03/20 19:00  
 **Location:** New Hall 402
 
