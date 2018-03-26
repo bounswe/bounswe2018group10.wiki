@@ -21,6 +21,7 @@
 
 ## Outcomes:
 + Reviewing diagrams has been postponed to the next week because they are not complete.
++ Deadline for completing class diagram has been set for Thursday night, for sequence diagram Sunday night.
 + Semih is the supervisor and will create agenda of the next week's meeting.
 + Ahmet, Abdüssamet Elinaz and Alim will prepare class diagram.
 + Barış, Canberk, Halil, Emin, Kaan, and Baran will prepare sequence diagrams.
