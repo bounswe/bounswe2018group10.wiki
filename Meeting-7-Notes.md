@@ -4,7 +4,7 @@
 
 ## Participants
 + [x] Halil Çetiner
-+ [] Barış Can Esmer
++ [ ] Barış Can Esmer
 + [x] Ahmet Faruk Çelimli
 + [x] Baran Kılıç
 + [x] Semih Basrik
