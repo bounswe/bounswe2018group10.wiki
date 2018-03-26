@@ -16,7 +16,7 @@
 * [Meeting #4](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-4-Notes)
 * [Meeting #5 (06.03.2018)](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-5-Notes-(06.03.18))
 * [Meeting #6](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-6-Notes)
-* [Meeting #7](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-Notes-%237)
+* [Meeting #7](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-7-Notes)
 
 
 ## Contribution
