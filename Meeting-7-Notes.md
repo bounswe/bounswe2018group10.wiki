@@ -22,6 +22,5 @@
 ## Outcomes:
 + Reviewing diagrams has been postponed to the next week because they are not complete.
 + Semih is the supervisor and will create agenda of the next week's meeting.
-+ Baran will write and upload meeting notes of this week.
 + Ahmet, Abdüssamet Elinaz and Alim will prepare class diagram.
 + Barış, Canberk, Halil, Emin, Kaan, and Baran will prepare sequence diagrams.
