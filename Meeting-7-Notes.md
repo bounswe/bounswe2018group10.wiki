@@ -20,7 +20,7 @@
 + Barış, Canberk, Halil, Emin, and Baran are similarly expected to demonstrate sequence diagram they prepared and get feedback.
 
 ## Outcomes:
-+ Reviewing of diagrams has been postponed to the next week because they are not complete.
++ Reviewing diagrams has been postponed to the next week because they are not complete.
 + Semih is the supervisor and will create agenda of the next week's meeting.
 + Baran will write and upload meeting notes of this week.
 + Ahmet, Abdüssamet Elinaz and Alim will prepare class diagram.
