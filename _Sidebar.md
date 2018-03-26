@@ -3,6 +3,7 @@
 * [Personas, User Stories and Acceptance Criteria](https://github.com/bounswe/bounswe2018group10/wiki/Personas,-User-Stories-and-Acceptance-Criteria)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2018group10/wiki/User-Scenarios)
 * [Class Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Class-Diagrams)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Sequence-Diagrams)
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
