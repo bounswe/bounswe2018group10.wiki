@@ -9,23 +9,23 @@ He lives in Antalya with his wife and is newlywed. He is in debt because the wed
 
 ### User Stories
 
-* As a freelancer I can add my resume to system so that I can get job offers.
-* As a freelancer I can search projects according to my skills so that I find an appropriate project for me.
-* As a freelancer I can show my past work via creating a bio page so that clients know me better.
-* As a freelancer I can rate the client after the project ends so that other freelancers have idea about the client.
-* As a freelancer I can ask my questions during the progress of the project so that I meet the expectations of the client.
+1. As a freelancer I can add my resume to system so that I can get job offers.
+1. As a freelancer I can search projects according to my skills so that I find an appropriate project for me.
+1. As a freelancer I can show my past work via creating a bio page so that clients know me better.
+1. As a freelancer I can rate the client after the project ends so that other freelancers have idea about the client.
+1. As a freelancer I can ask my questions during the progress of the project so that I meet the expectations of the client.
 
 ### Acceptance Criteria
 
-* I can upload my resume.
-* I can see my uploaded resume.
-* I can search projects.
-* I can filter the search results by tags.
-* I can add my picture to my profile.
-* I can add my personal info to my profile.
-* I can rate my client after the project ends.
-* I can send a message to my client when I am accepted for the project.
-* I can see my message history with my client.
+1. I can upload my resume.
+1. I can see my uploaded resume.
+1. I can search projects.
+1. I can filter the search results by tags.
+1. I can add my picture to my profile.
+1. I can add my personal info to my profile.
+1. I can rate my client after the project ends.
+1. I can send a message to my client when I am accepted for the project.
+1. I can see my message history with my client.
 
 ## 2) Client - Susan Kelso
 ### Persona
@@ -39,19 +39,19 @@ Having a congressman father, Susan always wanted to get involved in politics. Sh
 
 ### User Stories
 
-* As a client, I want to describe my project so that others can understand clearly what I want
-* As a client, I want to be able to suggest my project to the developers I like
-* As a client, I can rate the freelancer after the work is completed
+1. As a client, I want to describe my project so that others can understand clearly what I want
+1. As a client, I want to be able to suggest my project to the developers I like
+1. As a client, I can rate the freelancer after the work is completed
 
 ### Acceptance Criteria
 
-* I can see the resumes of other people.
-* I can determine maximum amount of bid for the project.
-* I can add my picture to my profile.
-* I can add my personal info to my profile.
-* I can rate the freelancer I worked with after the project ends.
-* I can add tags to my project.
-* I can send messages to other users.
+1. I can see the resumes of other people.
+1. I can determine maximum amount of bid for the project.
+1. I can add my picture to my profile.
+1. I can add my personal info to my profile.
+1. I can rate the freelancer I worked with after the project ends.
+1. I can add tags to my project.
+1. I can send messages to other users.
 
 ## 3) Guest User - Liam Neeson
 ### Persona
@@ -62,14 +62,14 @@ Liam Neeson is a recently retired professional with a very particular set of ski
 
 
 ### User Stories
-- As a professional, I can search and filter down projects to see if there are any project that requires my set of skills.
-- As a professional, I can see curretly available and completed projects, also the profiles of freelancers (his potential competitors) and their work and references in order to estimate a rate that reflects my level of expertise and is also competitive.
-- As a professional, once a promising project catches my eye, I can register and place a bid on the project.
+1. As a professional, I can search and filter down projects to see if there are any project that requires my set of skills.
+1. As a professional, I can see curretly available and completed projects, also the profiles of freelancers (his potential competitors) and their work and references in order to estimate a rate that reflects my level of expertise and is also competitive.
+1. As a professional, once a promising project catches my eye, I can register and place a bid on the project.
 
 ### Acceptance Criteria
 
-- I can find the search bar directly on the screen.
-- I get offered suggestions as I start to type keywords.
-- I can filter down the search result with respect to bids, completion status and skills required.
-- I can access a breakdown of current filtered set of results, such as min/max/average/final bid, completion duration, freelancer and client satisfaction levels.
-- I can sign up to the website without having to type in my details, using 3rd party services that I already use.
+1. I can find the search bar directly on the screen.
+1. I get offered suggestions as I start to type keywords.
+1. I can filter down the search result with respect to bids, completion status and skills required.
+1. I can access a breakdown of current filtered set of results, such as min/max/average/final bid, completion duration, freelancer and client satisfaction levels.
+1. I can sign up to the website without having to type in my details, using 3rd party services that I already use.
