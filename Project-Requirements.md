@@ -68,26 +68,26 @@
 
 ### 1.2 System Requirements
 
-#### 1.2.2 Project Post Requirements
-* **1.2.2.1** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
-* **1.2.2.2** While viewing the posting details, the user shall be notified of any change and any action that requires complete knowledge of the project shall be disabled.
-* **1.2.2.3** A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
+#### 1.2.1 Project Post Requirements
+* **1.2.1.1** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
+* **1.2.1.2** While viewing the posting details, the user shall be notified of any change and any action that requires complete knowledge of the project shall be disabled.
+* **1.2.1.3** A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
 
-#### 1.2.3 Bidding Requirements
-* **1.2.3.1** Previous bids with their amounts and dates shall be visible to public.
-* **1.2.3.2** The system shall notify the users in case of a change in the post details.
-* **1.2.3.3** In case of a change to post details, the post shall be suspended temporarily to discourage malicious edits.
+#### 1.2.2 Bidding Requirements
+* **1.2.2.1** Previous bids with their amounts and dates shall be visible to public.
+* **1.2.2.2** The system shall notify the users in case of a change in the post details.
+* **1.2.2.3** In case of a change to post details, the post shall be suspended temporarily to discourage malicious edits.
 
 
-#### 1.2.4 Recommendation Engine Requirements
-* **1.2.4.1** Freelancers shall be given a recommendation of project postings that are related to their previous jobs, fields, interests and tags they prefer.
-* **1.2.4.2** Clients shall be suggested of top and rising freelancers that may be interested in their posting.
-* **1.2.4.3** During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
+#### 1.2.3 Recommendation Engine Requirements
+* **1.2.3.1** Freelancers shall be given a recommendation of project postings that are related to their previous jobs, fields, interests and tags they prefer.
+* **1.2.3.2** Clients shall be suggested of top and rising freelancers that may be interested in their posting.
+* **1.2.3.3** During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
 
-#### 1.2.5 Payment Requirements
-* **1.2.5.1** The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.
-* **1.2.5.2** A variety of payment options shall be offered to the client, including but not limited to credit cards, cryptocurrencies, and an in-house currency.
-* **1.2.5.3** An in-house currency shall be implemented for certain operations such as promoting posts, profiles and account upgrades for certain premium features.
+#### 1.2.4 Payment Requirements
+* **1.2.4.1** The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.
+* **1.2.4.2** A variety of payment options shall be offered to the client, including but not limited to credit cards, cryptocurrencies, and an in-house currency.
+* **1.2.4.3** An in-house currency shall be implemented for certain operations such as promoting posts, profiles and account upgrades for certain premium features.
 
 ## 2. Nonfunctional Requirements
 ### 2.1. Security Requirements
