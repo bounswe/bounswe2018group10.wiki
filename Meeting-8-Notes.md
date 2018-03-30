@@ -20,5 +20,5 @@
 
 ## Outcomes:
 + There are 11 functional requirements, so each group member is going to create 2 test cases for a single functional requirement.
-+ Assignments are assigned to team members according to the order they appear on the sidebar of project homepage.
-+ Semih is the supervisor and will create agenda of the next week's meeting.
++ Functional requirements are assigned to team members according to the order they appear on the sidebar of project homepage. So, Halil takes the 1st functional requirement, Barış takes the 2nd one, and likewise.
++ Semih is the supervisor and will create agenda for the next week's meeting.
