@@ -4,6 +4,7 @@
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2018group10/wiki/User-Scenarios)
 * [Class Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Sequence-Diagrams)
+* [Test Cases](https://github.com/bounswe/bounswe2018group10/wiki/Test-Cases)
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
