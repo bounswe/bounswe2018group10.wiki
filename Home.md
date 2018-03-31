@@ -8,6 +8,7 @@ This page is the general index of the group10's project and the team.
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2018group10/wiki/User-Scenarios)
 * [Class Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Sequence-Diagrams)
+* [Test Cases](https://github.com/bounswe/bounswe2018group10/wiki/Test-Cases)
 
 ## Team Members
 + [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
