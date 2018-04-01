@@ -2,7 +2,7 @@
 **Test Case ID:** 1  
 **Test Case Name:** Giving freelancer feedback     
 **Description:** Testing client giving freelancer feedback after project completion   
-**Related Requirements:** 1.1.4.1.1  
+**Related Requirements:** [1.1.4.1.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#114-feedback-requirements)  
 **Designed by:** Baran Kılıç  
 **Design date:** 1/4/2018  
 **Executed by:** -  
@@ -31,7 +31,7 @@
 **Test Case ID:** 2  
 **Test Case Name:** Giving client feedback     
 **Description:** Testing freelancer giving client feedback  
-**Related Requirements:** 1.1.4.1.2  
+**Related Requirements:** [1.1.4.1.2](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#114-feedback-requirements)  
 **Designed by:** Baran Kılıç  
 **Design date:** 1/4/2018  
 **Executed by:** -  
