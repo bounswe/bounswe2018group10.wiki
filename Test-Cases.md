@@ -4,8 +4,8 @@
 **Description:** Testing client giving freelancer feedback after project completion   
 **Related Requirements:** 1.1.4.1.1  
 **Designed by:** Baran Kılıç  
-**Designed date:** 1/4/2018  
-**Execution by:** -  
+**Design date:** 1/4/2018  
+**Executed by:** -  
 **Execution date:** -
   
 **Preconditions:**  
@@ -33,8 +33,8 @@
 **Description:** Testing freelancer giving client feedback  
 **Related Requirements:** 1.1.4.1.2  
 **Designed by:** Baran Kılıç  
-**Designed date:** 1/4/2018  
-**Execution by:** -  
+**Design date:** 1/4/2018  
+**Executed by:** -  
 **Execution date:** -
   
 **Preconditions:**  
@@ -63,8 +63,8 @@
 **Description:** Client creates a project   
 **Related Requirements:** 1.1.3.1  
 **Designed by:** Ahmet Faruk Çelimli  
-**Designed date:** 01/04/2018  
-**Execution by:** -  
+**Design date:** 01/04/2018  
+**Executed by:** -  
 **Execution date:** -
   
 **Preconditions:**  
@@ -90,8 +90,8 @@
 **Description:** Client sends message to freelancer  
 **Related Requirements:** 1.1.3.5	  
 **Designed by:** Ahmet Faruk Çelimli  
-**Designed date:** 1/4/2018  
-**Execution by:** -  
+**Design date:** 1/4/2018  
+**Executed by:** -  
 **Execution date:** -
   
 **Preconditions:**  
@@ -111,17 +111,18 @@
 
 ## Test Case #5
 **Test Case ID:** 5  
-**Test Case Name:** Send Message
-**Description:** Freelancer searching for projects according to some keywords that he or she is interested in.          **Related Requirements:** 1.1.7.1	  
+**Test Case Name:** Send Message  
+**Description:** Freelancer searching for projects according to some keywords that he or she is interested in.  
+**Related Requirements:** 1.1.7.1	  
 **Designed by:** Kaan Ozgen  
-**Designed date:** 1/4/2018  
-**Execution by:** -  
+**Design date:** 1/4/2018  
+**Executed by:** -  
 **Execution date:** -
   
 **Preconditions:**  
-1.User has to log in 
-2.Any kind of user can use search engine
-3.There are projects which have been created by some users previously
+1. User has to log in 
+2. Any kind of user can use search engine
+3. There are projects which have been created by some users previously
 
 
 | Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
@@ -141,13 +142,13 @@
 **Description:** Freelancer searching for projects according to some keywords that he or she is interested in that appear in project description  
 **Related Requirements:** 1.1.7.2	  
 **Designed by:** Kaan Ozgen  
-**Designed date:** 1/4/2018  
-**Execution by:** -  
+**Design date:** 1/4/2018  
+**Executed by:** -  
 **Execution date:** -
  
 **Preconditions:**  
-1.User has to log in 
-2.Any kind of user can use search engine
+1. User has to log in 
+2. Any kind of user can use search engine
 3. There are projects which have been created by some users previously
 
 
@@ -167,8 +168,8 @@
 **Description:** Testing client doing advance payment for project   
 **Related Requirements:** [1.2.4.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#124-payment-requirements)   
 **Designed by:** [Emin Vergili](https://github.com/bounswe/bounswe2018group10/wiki/Muhammed-Emin-Vergili)         
-**Designed date:** 01/04/2018  
-**Execution by:** -  
+**Design date:** 01/04/2018  
+**Executed by:** -  
 **Execution date:** -
   
 **Preconditions:**  
@@ -200,8 +201,8 @@
 **Description:**    
 **Related Requirements:**    
 **Designed by:**  
-**Designed date:**   
-**Execution by:**   
+**Design date:**   
+**Executed by:**   
 **Execution date:**
   
 **Preconditions:**  
