@@ -110,9 +110,9 @@
 1. A message whose text is "Hello" has been sent to freelancer.
 
 ## Test Case #5
-**Test Case ID:**5
-**Test Case Name:**Searching with keywords  
-**Description:**Freelancer searching for projects according to some keywords that he or she is interested in  
+**Test Case ID:** 5
+**Test Case Name:** Searching with keywords  
+**Description:** Freelancer searching for projects according to some keywords that he or she is interested in  
 **Related Requirements:** 1.1.7.1   
 **Designed by:** Kaan Özgen  
 **Designed date:** 1/04/2018
@@ -137,9 +137,9 @@
 
 
 ## Test Case #6
-**Test Case ID:**6
-**Test Case Name:**  Searching with keywords that appear in description of the project
-**Description: Freelancer searching for projects according to some keywords that he or she is interested in that appear in project description
+**Test Case ID:** 6
+**Test Case Name:** Searching with keywords that appear in description of the project
+**Description:** Freelancer searching for projects according to some keywords that he or she is interested in that appear in project description
 **Related Requirements:** 1.1.7.2  
 **Designed by:** Kaan Özgen  
 **Designed date:** 1/04/2018
