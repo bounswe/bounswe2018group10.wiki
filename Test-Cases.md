@@ -109,6 +109,59 @@
 **Postconditions:**  
 1. A message whose text is "Hello" has been sent to freelancer.
 
+## Test Case #5
+**Test Case ID:5
+**Test Case Name:  Searching with keywords  
+**Description: Freelancer searching for projects according to some keywords that he or she is interested in  
+**Related Requirements: 1.1.7.1   
+**Designed by: Kaan Özgen  
+**Designed date: 1/04/2018
+**Execution by: —
+**Execution date: —
+  
+**Preconditions:**  
+1.User has to log in 
+2.Any kind of user can use search engine
+3. There are projects which have been created by some users previously
+
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 | Freelancer clicks “Search bar” |  | Bar will enable freelancer to type text in itself and a cursor may also show up |  |  | |
+| 2 | Freelancer clicks on the keyword box next to the search bar  |  | keyword box is shown with a check mark in it |  |  | |
+| 3 | Freelancer types some keywords in the search bar and presses enter or clicks “Search” button | Freelancer types “Java Project” into the “search bar” | Search engine filters available projects according to the keywords “Java Project” provided by the freelancer and shows them to freelancer |  |  | |
+| 4 | Check Postcondition 1  |  |  |  |  | |
+
+**Postconditions:**  
+1. Freelancer sees available projects that include the keywords that (s)he provided.
+
+
+## Test Case #6
+**Test Case ID:6
+**Test Case Name:  Searching with keywords that appear in description of the project
+**Description: Freelancer searching for projects according to some keywords that he or she is interested in that appear in project description
+**Related Requirements: 1.1.7.2  
+**Designed by: Kaan Özgen  
+**Designed date: 1/04/2018
+**Execution by: —
+**Execution date: —
+  
+**Preconditions:**  
+1.User has to log in 
+2.Any kind of user can use search engine
+3. There are projects which have been created by some users previously
+
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 | Freelancer clicks “Search bar” |  | Bar will enable freelancer to type text in itself and a cursor may also show up |  |  | |
+| 2 | Freelancer clicks on the “description” box next to the search bar  |  |”description” box is shown with a check mark in it |  |  | |
+| 3 | Freelancer types some keywords in the search bar and presses enter or clicks “Search” button | Freelancer types “limited experience” and “C++” into the “search bar” | Search engine filters available projects according to the keywords that appear in project descriptions  “limited experience,C++” and shows them to freelancer |  |  | |
+| 4 | Check Postcondition 1  |  |  |  |  | |
+
+**Postconditions:**  
+1. Freelancer sees available projects that include the keywords in the description part  that (s)he provided.
+
 ## Test Case #21
 **Test Case ID:** 21  
 **Test Case Name:** Advance payment   
