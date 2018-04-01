@@ -289,14 +289,14 @@
 2. Advance payment amount has sent to ffreelancer account from the system payment pool.
 
 ## Test Case #12
-**Test Case ID:** 12  
-**Test Case Name:** Communicating
-**Description:** A client and a freelancer communicates with each other through message system
-**Related Requirements:** [1.1.6.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#116-messaging-requirements)   	  
-**Designed by:** [Canberk Yıldırım](https://github.com/bounswe/bounswe2018group10/wiki/Canberk-Yıldırım) 
-**Design date:** 1/4/2018  
-**Executed by:** -  
-**Execution date:** -
+**Test Case ID:** 12                  
+**Test Case Name:** Communicating               
+**Description:** A client and a freelancer communicates with each other through message system               
+**Related Requirements:** [1.1.6.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#116-messaging-requirements)                 
+**Designed by:** [Canberk Yıldırım](https://github.com/bounswe/bounswe2018group10/wiki/Canberk-Yıldırım)            
+**Design date:** 1/4/2018             
+**Executed by:** -            
+**Execution date:** -    
   
 **Preconditions:**  
 1. The user must be signed in to the system.
