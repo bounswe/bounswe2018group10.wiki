@@ -162,8 +162,8 @@
 **Postconditions:**  
 1. Freelancer sees available projects that include the keywords in the description part  that (s)he provided.
 
-## Test Case #15
-**Test Case ID:**  15   
+## Test Case #7
+**Test Case ID:**  7   
 **Test Case Name:** Post Title Spam Check     
 **Description:** System checks given post title to see if it is a spam and suggests better titles depending on other inputs.   
 **Related Requirements:** 1.2.1.1    
@@ -188,8 +188,8 @@
 1. System shows a pop up with the given suggestions.
 
 
-## Test Case #16
-**Test Case ID:**  16   
+## Test Case #8
+**Test Case ID:**  8   
 **Test Case Name:** Report Post     
 **Description:** A subroutine to allow registered users to report a posting.  
 **Related Requirements:** 1.2.1.3   
@@ -213,8 +213,8 @@
 1. System adds the post to moderation queue.
 
 
-## Test Case #17
-**Test Case ID:** 17  
+## Test Case #9
+**Test Case ID:** 9  
 **Test Case Name:** Post Detail Change Notification   
 **Description:** Systems dispatches notifications upon a change in project details.  
 **Related Requirements:**  1.2.2.2  
@@ -234,8 +234,8 @@
 
 
 
-## Test Case #18
-**Test Case ID:** 18  
+## Test Case #10
+**Test Case ID:** 10  
 **Test Case Name:** Post Suspension Subroutine  
 **Description:** Systems suspends the posting on a change in its details until the changes are approved  
 **Related Requirements:**  1.2.2.3  
@@ -255,8 +255,8 @@
 | 3    | The moderators supervising the post's category are notified |                                           | `"A change in <Project Title> details needs your approval"` |               |           |         | ;;; |
 
 
-## Test Case #21
-**Test Case ID:** 21  
+## Test Case #11
+**Test Case ID:** 11  
 **Test Case Name:** Advance payment   
 **Description:** Testing client doing advance payment for project   
 **Related Requirements:** [1.2.4.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#124-payment-requirements)   
@@ -313,8 +313,8 @@
 1. A message whose text is "Hello" has been sent to freelancer or client.
 
 
-## Test Case #22
-**Test Case ID:** 22  
+## Test Case #13
+**Test Case ID:** 13  
 **Test Case Name:** User Account Creation    
 **Description:** Users login   
 **Related Requirements:** 1.1.1.1  
@@ -338,8 +338,8 @@
 **Postconditions:**  
 1. There is a user at our DB with current users Facebook info.
 
-## Test Case #23
-**Test Case ID:** 23  
+## Test Case #14
+**Test Case ID:** 14  
 **Test Case Name:** Forced Signin    
 **Description:** Users shall be asked to create an account, or login when they want to commit to creating a project posting   
 **Related Requirements:** 1.1.1.2  
