@@ -112,7 +112,7 @@
 ## Test Case #5
 **Test Case ID:** 5
 **Test Case Name:** Searching with keywords  
-**Description:** Freelancer searching for projects according to some keywords that he or she is interested in  
+**Description:** Freelancer searching for projects according to some keywords that he or she is interested in
 **Related Requirements:** 1.1.7.1   
 **Designed by:** Kaan Özgen  
 **Designed date:** 1/04/2018
