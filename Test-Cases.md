@@ -110,19 +110,19 @@
 1. A message whose text is "Hello" has been sent to freelancer.
 
 ## Test Case #5
-**Test Case ID:** 5
-**Test Case Name:** Searching with keywords  
-**Description:** Freelancer searching for projects according to some keywords that he or she is interested in
-**Related Requirements:** 1.1.7.1   
-**Designed by:** Kaan Özgen  
-**Designed date:** 1/04/2018
-**Execution by:** —
-**Execution date:** —
+**Test Case ID:** 5  
+**Test Case Name:** Send Message     
+**Description:** Freelancer searching for projects according to some keywords that he or she is interested in 
+**Related Requirements:** 1.1.7.1	  
+**Designed by:** Kaan Ozgen  
+**Designed date:** 1/4/2018  
+**Execution by:** -  
+**Execution date:** -
   
 **Preconditions:**  
 1.User has to log in 
 2.Any kind of user can use search engine
-3. There are projects which have been created by some users previously
+3.There are projects which have been created by some users previously
 
 
 | Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
@@ -137,15 +137,15 @@
 
 
 ## Test Case #6
-**Test Case ID:** 6
-**Test Case Name:** Searching with keywords that appear in description of the project
-**Description:** Freelancer searching for projects according to some keywords that he or she is interested in that appear in project description
-**Related Requirements:** 1.1.7.2  
-**Designed by:** Kaan Özgen  
-**Designed date:** 1/04/2018
-**Execution by:** —
-**Execution date:** —
-  
+**Test Case ID:** 6  
+**Test Case Name:** Send Message     
+**Description:** Freelancer searching for projects according to some keywords that he or she is interested in that appear in project description  
+**Related Requirements:** 1.1.7.2	  
+**Designed by:** Kaan Ozgen  
+**Designed date:** 1/4/2018  
+**Execution by:** -  
+**Execution date:** -
+ 
 **Preconditions:**  
 1.User has to log in 
 2.Any kind of user can use search engine
