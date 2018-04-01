@@ -363,6 +363,45 @@
 **Postconditions:**  
 1. There is a user at our DB with current users Facebook info.
 
+## Test Case #15            
+**Test Case ID:** 15 
+**Test Case Name:** Giving freelancer recommendations 
+**Description:** A freelancer is given project recommendations about his previous projects or skills and interests 
+**Related Requirements:**    1.2.3.1 
+**Designed by:** Yaşar Alim Türkmen 
+**Design date:** 01.04.2018 
+**Executed by:** 
+**Execution date:** 
+  
+**Preconditions:**  
+1. A freelancer is logged in
+1. He goes to his dashboard page
+
+| Step | Action                                  | Test Data                                                                  | Expected Result                                                                       | Actual Result | Pass/Fail | Comment |     |
+|------|-----------------------------------------|----------------------------------------------------------------------------|---------------------------------------------------------------------------------------|---------------|-----------|---------|-----|
+| 1    | System shows a list of related projects | `{"interests": ["java", "web", "machine learning"], "completedWorks": []}` | `{"related": [{"id": 123, "title": "We need a scraper that uses machine learning"}]}` |               |           |         |     |
+| 2    | User clicks a recommendation            | `HTTP GET: /projects/123-we-need-a-web-scraper/`                           | `HTTP 200: OK`                                                                        |               |           |         |     |
+
+## Test Case #16
+**Test Case ID:** 16
+**Test Case Name:** Giving client recommendations
+**Description:** System recommends some top and rising freelancers to the client
+**Related Requirements:** 1.2.3.2  
+**Designed by:** Yaşar Alim Türkmen
+**Design date:** 01.04.2018
+**Executed by:**   
+**Execution date:**
+  
+**Preconditions:**  
+1. A client is logged in
+1. He posts a project and views it
+
+| Step | Action                                                                           | Test Data                                                               | Expected Result                                                         | Actual Result | Pass/Fail | Comment |     |
+|------|----------------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|---------------|-----------|---------|-----|
+| 1    | System gets the list of project tags                                             | `{"id": 346, "title": "Urgent Project", "tags": ["java", "js", "css"]}` |                                                                         |               |           |         |     |
+| 2    | System recommends a list of freelancers that might be interested in said project |                                                                         | `{"freelancers": [{"id": 20, "name": "Rajud Chanjad", "score": 0.95}]}` |               |           |         |     |
+
+
 ## Test Case Template
 **Test Case ID:**  
 **Test Case Name:**    
