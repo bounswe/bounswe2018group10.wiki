@@ -31,6 +31,7 @@
 * **1.1.2.6** Freelancers shall be able to pin and remove previous contracts to their account.
 * **1.1.2.7** Freelancers shall be able to save and rerun a search query and shall be given an option to be notified of any new postings that correspond to said search.
 * **1.1.2.8** Freelancers shall be able to filter search results down to their certain categories, tags, and budget range.
+* **1.1.2.9** Freelancers shall be able to bid for a project.
 
 #### 1.1.3 Client Requirements
 * **1.1.3.1** Clients shall be able to create project postings with a certain deadline, a list of tags, a budget range, and be presented a rich editor to fill in project details.
