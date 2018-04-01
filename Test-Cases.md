@@ -109,6 +109,38 @@
 **Postconditions:**  
 1. A message whose text is "Hello" has been sent to freelancer.
 
+## Test Case #21
+**Test Case ID:** 21  
+**Test Case Name:** Advance payment   
+**Description:** Testing client doing advance payment for project   
+**Related Requirements:** [1.2.4.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#124-payment-requirements)   
+**Designed by:** [Emin Vergili](https://github.com/bounswe/bounswe2018group10/wiki/Muhammed-Emin-Vergili)         
+**Designed date:** 01/04/2018  
+**Execution by:** -  
+**Execution date:** -
+  
+**Preconditions:**  
+1. The user is logged in.
+2. The user has created a project.
+3. The user has selected a bidder for the project.
+4. The user and the freelancer agreed upon advance payment amount and conditions.
+5. The user is on the advance payment page. 
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 | User enters advance payment amount | advancePaymentAmount = 50 |  |  |  | |
+| 2 | User selects payment currency | paymentCurrency = "₺" |  |  |  | |
+| 3 | User selects payment method | paymentMethod = "Credit Card" | The system shows 'Credit Card Info' section |  |  | |
+| 4 | User enters credit card information | cardNum = 1234123412341234, cardOwner = "John Doe", cardExpDate = "06-28" | The system makes 'Finish Payment Button' active if all the fields filled. |  |  | |
+| 5 | User clicks 'Finish Payment Button' | cardDataValid = True | The system checks if the entered info is valid and payment can be performable, if it is so the payment performed. |  |  | |
+| 6 | Check postcondition 1 |  |  |  |  | |
+| 7 | Check postcondition 2 | clientAdvanceConfirm = True, freelancerAdvanceConfirm = True | The system checks if both confirmations are done, if it is so the payment performed.  |  |  | |
+
+
+
+**Postconditions:**  
+1. Advance payment amount has draw from the client account to the system payment pool.
+2. Advance payment amount has sent to ffreelancer account from the system payment pool.
 
 ## Test Case Template
 **Test Case ID:**  
