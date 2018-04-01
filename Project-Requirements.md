@@ -76,8 +76,8 @@
 
 #### 1.2.2 Bidding Requirements
 * **1.2.2.1** Previous bids with their amounts and dates shall be visible to public.
-* **1.2.2.2** The system shall notify the users in case of a change in the post details.
-* **1.2.2.3** In case of a change to post details, the post shall be suspended temporarily to discourage malicious edits.
+* **1.2.2.2** The system shall notify the users upon a change in the post details.
+* **1.2.2.3** In case of a change to post details, the post shall be suspended temporarily and be put in moderation queue to confirm the change.
 
 
 #### 1.2.3 Recommendation Engine Requirements
