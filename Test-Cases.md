@@ -341,7 +341,7 @@
 ## Test Case #23
 **Test Case ID:** 23  
 **Test Case Name:** Forced Signin    
-**Description:** Users shall be asked to create an account, or login when they want to commit to creating a project posting. 
+**Description:** Users shall be asked to create an account, or login when they want to commit to creating a project posting   
 **Related Requirements:** 1.1.1.2  
 **Designed by:** Halil Çetiner  
 **Design date:** 01/04/2018  
