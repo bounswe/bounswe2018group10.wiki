@@ -162,8 +162,58 @@
 **Postconditions:**  
 1. Freelancer sees available projects that include the keywords in the description part  that (s)he provided.
 
+## Test Case #15
+**Test Case ID:**  15
+**Test Case Name:** Post Title Spam Check   
+**Description:** System checks given post title to see if it is a spam and suggests better titles depending on other inputs
+**Related Requirements:** 1.2.1.1
+**Designed by:** Elifnaz Utkan
+**Design date:** 20180401
+**Executed by:** -
+**Execution date:** -
+  
+**Preconditions:**  
+1. Client is logged in
+1. Client is on post creation page
 
-## Test Case Template
+| Step | Action                                         | Test Data                                        | Expected Result                                                                                                        | Actual Result | Pass/fail | Comment |
+|------|------------------------------------------------|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|---------------|-----------|---------|
+| 1    | User types in a project title                  | `"I need help"`                                  | `input.isSpam = true;`                                                                                                 |               |           |         |
+| 2    | System uses given category and tag inputs      | `["Web Design", "E-Commerce", "Small Business"]` | `HTTP 200: OK`                                                                                                         |               |           |         |
+| 3    | System proposes several suggestions            |                                                  | `return ["Need a e-commerce website for my small business", "I want to set up an online store for my small business"]` |               |           |         |
+| 3    | System shows a tooltip with returned proposals |                                                  | `"Hey, here're some suggestions for you to better promote your project:"`                                              |               |           |         |
+
+
+**Postconditions:**  
+1. System shows a pop up with the given suggestions.
+
+
+## Test Case #16
+**Test Case ID:**  16
+**Test Case Name:** Report Post   
+**Description:** A subroutine to allow registered users to report a posting.
+**Related Requirements:** 1.2.1.3
+**Designed by:** Elifnaz Utkan
+**Design date:** 20180401
+**Executed by:** -  
+**Execution date:** -
+
+**Preconditions:**  
+1. A Client or a Freelancer is logged in.
+1. The user is viewing the details of a post.
+1. User scrolls down to the post colophon.
+
+| Step | Action                       | Test Data                                          | Expected Result                                                                    | Actual Result | Pass/Fail | Comment |     |
+|------|------------------------------|----------------------------------------------------|------------------------------------------------------------------------------------|---------------|-----------|---------|-----|
+| 1    | User clicks _Report_ button  | `POST /project/<id>?report=1`                      | A popover appears with prefilled options                                           |               |           |         |     |
+| 2    | User picks `Misleading Info` | `{"action": "report", "reason":"Misleading Info"}` | System shows a toast notification saying `"The post has been reported, thank you"` |               |           |         |     |
+
+
+**Postconditions:**  
+1. System adds the post to moderation queue.
+
+
+## Test Case #17
 **Test Case ID:** 17  
 **Test Case Name:** Post Detail Change Notification   
 **Description:** Systems dispatches notifications upon a change in project details.  
@@ -184,7 +234,7 @@
 
 
 
-## Test Case Template
+## Test Case #18
 **Test Case ID:** 18  
 **Test Case Name:** Post Suspension Subroutine  
 **Description:** Systems suspends the posting on a change in its details until the changes are approved  
