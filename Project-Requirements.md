@@ -70,8 +70,8 @@
 ### 1.2 System Requirements
 
 #### 1.2.1 Project Post Requirements
-* **1.2.1.1** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the user.
-* **1.2.1.2** While viewing the posting details, the user shall be notified of any change and any action that requires complete knowledge of the project shall be disabled.
+* **1.2.1.1** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the client.
+* **1.2.1.2** While viewing the posting details, the freelancers shall be notified of any change and any action that requires complete knowledge of the project shall be disabled.
 * **1.2.1.3** A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
 
 #### 1.2.2 Bidding Requirements
