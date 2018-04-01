@@ -288,6 +288,31 @@
 1. Advance payment amount has draw from the client account to the system payment pool.
 2. Advance payment amount has sent to ffreelancer account from the system payment pool.
 
+## Test Case #12
+**Test Case ID:** 12  
+**Test Case Name:** Communicating
+**Description:** A client and a freelancer communicates with each other through message system
+**Related Requirements:** [1.1.6.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#116-messaging-requirements)   	  
+**Designed by:** [Canberk Yıldırım](https://github.com/bounswe/bounswe2018group10/wiki/Canberk-Yıldırım) 
+**Design date:** 1/4/2018  
+**Executed by:** -  
+**Execution date:** -
+  
+**Preconditions:**  
+1. The user must be signed in to the system.
+2. The bid must be accepted on the project.
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 | User clicks "Message" button |  | The system opens a small new window at the right bottom corner of the screen. |  |  | |
+| 2 | User types "Hello" | message = "Hello" | The system sets content of textbox to “Hello”. |  |  | |
+| 3 | User clicks "Send" button |  | The system sends message of client to freelancer or freelancer to client.  |  |  | |
+| 4 | Check postcondition 1 |  |  |  |  | |
+
+**Postconditions:**  
+1. A message whose text is "Hello" has been sent to freelancer or client.
+
+
 ## Test Case Template
 **Test Case ID:**  
 **Test Case Name:**    
