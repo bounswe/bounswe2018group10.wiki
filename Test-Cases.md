@@ -111,7 +111,7 @@
 
 ## Test Case #5
 **Test Case ID:** 5  
-**Test Case Name:** Send Message     
+**Test Case Name:** Send Message
 **Description:** Freelancer searching for projects according to some keywords that he or she is interested in 
 **Related Requirements:** 1.1.7.1	  
 **Designed by:** Kaan Ozgen  
