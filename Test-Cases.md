@@ -162,6 +162,56 @@
 **Postconditions:**  
 1. Freelancer sees available projects that include the keywords in the description part  that (s)he provided.
 
+
+1.2.2 Bidding Requirements
+
+    1.2.2.1 Previous bids with their amounts and dates shall not be visible to public.
+    1.2.2.2 The system shall notify the users in case of a change in the post details.
+    1.2.2.3 In case of a change to post details, the post shall be suspended temporarily to discourage malicious edits.
+
+
+## Test Case Template
+**Test Case ID:** 17
+**Test Case Name:** Post Detail Change Notification   
+**Description:** Systems dispatches notifications upon a change in project details.
+**Related Requirements:**  1.2.2.2  
+**Designed by:** Abdussamet Kocak 
+**Design date:** 20180401  
+**Executed by:**   
+**Execution date:**
+  
+**Preconditions:**  
+1. A client is logged in and is on edit post page
+1. The client submits their edits.
+
+| Step | Action                                             | Test Data                                  | Expected Result                             | Actual Result | Pass/Fail | Comment |     |
+|------|----------------------------------------------------|--------------------------------------------|---------------------------------------------|---------------|-----------|---------|-----|
+| 1    | User clicks `Save` button                          | `{"changes": [{"budget": [100,200]}]`      | System accepts the change                   |               |           |         |     |
+| 2    | System creates a notification pushes it to clients | `<Project Title> details has been changed` | Email and push notifications are dispatched |               |           |         |     |
+
+
+
+## Test Case Template
+**Test Case ID:** 18
+**Test Case Name:** Post Suspension Subroutine
+**Description:** Systems suspends the posting on a change in its details until the changes are approved
+**Related Requirements:**  1.2.2.3
+**Designed by:** Abdussamet Kocak 
+**Design date:** 20180401  
+**Executed by:**   
+**Execution date:**
+
+
+**Preconditions:**  
+1. Client submits a change in post details
+
+| Step | Action                                                      | Test Data                                 | Expected Result                                             | Actual Result | Pass/Fail | Comment |     |
+|------|-------------------------------------------------------------|-------------------------------------------|-------------------------------------------------------------|---------------|-----------|---------|-----|
+| 1    | Client submits the edit                                     | `{"changes": [{"deadline": 1522627200}]}` | System saves the edit                                       |               |           |         |     |
+| 2    | The status of the post is changed to `SUSPENDED`            |                                           | The post is added to the moderation queue                   |               |           |         |     |
+| 3    | The moderators supervising the post's category are notified |                                           | `"A change in <Project Title> details needs your approval"` |               |           |         | ;;; |
+
+
 ## Test Case #21
 **Test Case ID:** 21  
 **Test Case Name:** Advance payment   
