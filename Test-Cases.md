@@ -163,22 +163,15 @@
 1. Freelancer sees available projects that include the keywords in the description part  that (s)he provided.
 
 
-1.2.2 Bidding Requirements
-
-    1.2.2.1 Previous bids with their amounts and dates shall not be visible to public.
-    1.2.2.2 The system shall notify the users in case of a change in the post details.
-    1.2.2.3 In case of a change to post details, the post shall be suspended temporarily to discourage malicious edits.
-
-
 ## Test Case Template
-**Test Case ID:** 17
+**Test Case ID:** 17  
 **Test Case Name:** Post Detail Change Notification   
-**Description:** Systems dispatches notifications upon a change in project details.
+**Description:** Systems dispatches notifications upon a change in project details.  
 **Related Requirements:**  1.2.2.2  
-**Designed by:** Abdussamet Kocak 
+**Designed by:** Abdussamet Kocak  
 **Design date:** 20180401  
 **Executed by:**   
-**Execution date:**
+**Execution date:**  
   
 **Preconditions:**  
 1. A client is logged in and is on edit post page
@@ -192,11 +185,11 @@
 
 
 ## Test Case Template
-**Test Case ID:** 18
-**Test Case Name:** Post Suspension Subroutine
-**Description:** Systems suspends the posting on a change in its details until the changes are approved
-**Related Requirements:**  1.2.2.3
-**Designed by:** Abdussamet Kocak 
+**Test Case ID:** 18  
+**Test Case Name:** Post Suspension Subroutine  
+**Description:** Systems suspends the posting on a change in its details until the changes are approved  
+**Related Requirements:**  1.2.2.3  
+**Designed by:** Abdussamet Kocak  
 **Design date:** 20180401  
 **Executed by:**   
 **Execution date:**
