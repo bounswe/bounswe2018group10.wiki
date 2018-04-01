@@ -313,6 +313,56 @@
 1. A message whose text is "Hello" has been sent to freelancer or client.
 
 
+## Test Case #22
+**Test Case ID:** 22  
+**Test Case Name:** User Account Creation    
+**Description:** Users login   
+**Related Requirements:** 1.1.1.1  
+**Designed by:** Halil Çetiner  
+**Design date:** 01/04/2018  
+**Executed by:** -  
+**Execution date:** -
+  
+**Preconditions:**  
+1. The user should have signed up before.
+2. The user must have either an email account or a social media account.
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1.1 | User clicks to sign in button. |  | Sign in page opens. |  |  | |
+| 2.1 | User enters their username/email and password | username:test password:testPas5w0rd | If the credentials pass the authentication test, window redirects to parent page. |  |  | |
+| 2.2.1 | User clicks to 'Login with 3rd party' button  | User clicks to 'Login with Facebook' and authorizes our app. | A window opens for user to login via 3rd party and after login a callback function starts with 3rd party API's return params. |  |  | |
+| 2.2.2 | User does nothing, just sees a temporary callback page.  | | If return params matches any user at our DB, user signs in. If not, a new account will be created. Both way, window redirects to parent page. |  |  | |
+| 2.2.3 | Check postcondition 1 |  |  |  |  | |
+
+**Postconditions:**  
+1. There is a user at our DB with current users Facebook info.
+
+## Test Case #23
+**Test Case ID:** 23  
+**Test Case Name:** Forced Signin    
+**Description:** Users shall be asked to create an account, or login when they want to commit to creating a project posting. 
+**Related Requirements:** 1.1.1.2  
+**Designed by:** Halil Çetiner  
+**Design date:** 01/04/2018  
+**Executed by:** -  
+**Execution date:** -
+
+
+**Preconditions:**  
+1. The user must have either an email account or a social media account.
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 | User clicks to 'Create a project' button  | | If user has not signed in yet, sign in page opens. |  |  | |
+| 2.1 | User enters their username/email and password | username:test password:testPas5w0rd | If the credentials pass the authentication test, window redirects to project creation page. |  |  | |
+| 2.2.1 | User clicks to 'Login with 3rd party app' button  | | A window opens for user to login via 3rd party and after login a callback function starts with 3rd party API's return params. |  |  | |
+| 2.2.2 | User does nothing, just sees a temporary callback page.  | | If return params matches any user at our DB, user signs in. If not, a new account will be created. Both way, window redirects to project creation page. |  |  | |
+| 2.2.3 | Check postcondition 1 |  |  |  |  | |
+
+**Postconditions:**  
+1. There is a user at our DB with current users Facebook info.
+
 ## Test Case Template
 **Test Case ID:**  
 **Test Case Name:**    
