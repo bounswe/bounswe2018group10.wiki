@@ -166,7 +166,7 @@
 **Test Case ID:**  7   
 **Test Case Name:** Post Title Spam Check     
 **Description:** System checks given post title to see if it is a spam and suggests better titles depending on other inputs.   
-**Related Requirements:** [1.2.1.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#121-project-post-requirements)    
+**Related Requirements:** [1.2.1.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#121-project-post-requirements)       
 **Designed by:** Elifnaz Utkan   
 **Design date:** 20180401    
 **Executed by:** -    
@@ -192,7 +192,7 @@
 **Test Case ID:**  8   
 **Test Case Name:** Report Post     
 **Description:** A subroutine to allow registered users to report a posting.  
-**Related Requirements:** [1.2.1.3](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#121-project-post-requirements)
+**Related Requirements:** [1.2.1.3](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#121-project-post-requirements)   
 **Designed by:** Elifnaz Utkan    
 **Design date:** 20180401   
 **Executed by:** -    
