@@ -57,6 +57,58 @@
 **Postconditions:**  
 1. The feedback with paymentRate = 5 , communicationRate = 2, projDescRate = 3 and commentText= "" values for client is saved in the database.
 
+## Test Case #3
+**Test Case ID:** 3  
+**Test Case Name:** Create Project    
+**Description:** Client creates a project   
+**Related Requirements:** 1.1.3.1  
+**Designed by:** Ahmet Faruk Çelimli  
+**Designed date:** 01/04/2018  
+**Execution by:** -  
+**Execution date:** -
+  
+**Preconditions:**  
+1. The user must be signed in to the system.
+2. The user must use a client account.
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 | User clicks “Create Project” button |  | The system opens a new window for client to specify general information about project. |  |  | |
+| 2 | User sets deadline  | 07/07/2018 | The system sets project deadline to 07/07/2018. |  |  | |
+| 3 | User chooses tags from list | Tags = Java-Android-Mobile Programming | The system sets java, android and mobile programming tags to project. |  |  | |
+| 4 | User sets budget range | Budget Range = 100$-200$ | The system sets project budget range to 100$-200$. |  |  | |
+| 5 | User adds project details | Upload "description.pdf" | The system attaches the uploaded pdf file as the description of the project. |  |  | |
+| 6 | User clicks “Submit” button |  | The system creates the project. |  |  | |
+| 7 | Check postcondition 1 |  |  |  |  | |
+
+**Postconditions:**  
+1. A new project whose deadline is 07/07/2018, tags are java, android and mobile programming, budget range is 100$-200$ and details given in a pdf file is created.
+
+## Test Case #4
+**Test Case ID:** 4  
+**Test Case Name:** Send Message     
+**Description:** Client sends message to freelancer  
+**Related Requirements:** 1.1.3.5	  
+**Designed by:** Ahmet Faruk Çelimli  
+**Designed date:** 1/4/2018  
+**Execution by:** -  
+**Execution date:** -
+  
+**Preconditions:**  
+1. The user must be signed in to the system.
+2. The user must use a client account.
+3. The user must choose a freelancer for his/her project.
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 | User clicks "Message" button |  | The system opens a small new window at the right bottom corner of the screen. |  |  | |
+| 2 | User types "Hello" | message = "Hello" | The system sets content of textbox to “Hello”. |  |  | |
+| 3 | User clicks "Send" button |  | The system sends message of client to freelancer.  |  |  | |
+| 4 | Check postcondition 1 |  |  |  |  | |
+
+**Postconditions:**  
+1. A message whose text is "Hello" has been sent to freelancer.
+
 
 ## Test Case Template
 **Test Case ID:**  
