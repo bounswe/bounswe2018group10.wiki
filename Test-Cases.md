@@ -163,14 +163,14 @@
 1. Freelancer sees available projects that include the keywords in the description part  that (s)he provided.
 
 ## Test Case #15
-**Test Case ID:**  15
-**Test Case Name:** Post Title Spam Check   
-**Description:** System checks given post title to see if it is a spam and suggests better titles depending on other inputs
-**Related Requirements:** 1.2.1.1
-**Designed by:** Elifnaz Utkan
-**Design date:** 20180401
-**Executed by:** -
-**Execution date:** -
+**Test Case ID:**  15   
+**Test Case Name:** Post Title Spam Check     
+**Description:** System checks given post title to see if it is a spam and suggests better titles depending on other inputs.   
+**Related Requirements:** 1.2.1.1    
+**Designed by:** Elifnaz Utkan   
+**Design date:** 20180401    
+**Executed by:** -    
+**Execution date:** -   
   
 **Preconditions:**  
 1. Client is logged in
@@ -189,14 +189,14 @@
 
 
 ## Test Case #16
-**Test Case ID:**  16
-**Test Case Name:** Report Post   
-**Description:** A subroutine to allow registered users to report a posting.
-**Related Requirements:** 1.2.1.3
-**Designed by:** Elifnaz Utkan
-**Design date:** 20180401
-**Executed by:** -  
-**Execution date:** -
+**Test Case ID:**  16   
+**Test Case Name:** Report Post     
+**Description:** A subroutine to allow registered users to report a posting.  
+**Related Requirements:** 1.2.1.3   
+**Designed by:** Elifnaz Utkan    
+**Design date:** 20180401   
+**Executed by:** -    
+**Execution date:** -   
 
 **Preconditions:**  
 1. A Client or a Freelancer is logged in.
