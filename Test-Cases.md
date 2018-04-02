@@ -401,6 +401,51 @@
 | 1    | System gets the list of project tags                                             | `{"id": 346, "title": "Urgent Project", "tags": ["java", "js", "css"]}` |                                                                         |               |           |         |     |
 | 2    | System recommends a list of freelancers that might be interested in said project |                                                                         | `{"freelancers": [{"id": 20, "name": "Rajud Chanjad", "score": 0.95}]}` |               |           |         |     |
 
+## Test Case #17
+**Test Case ID:** 17
+**Test Case Name:** Freelancer adds a project to its favorites   
+**Description:** Freelancer comes across a project that s/he likes and wants to add it to its favorite list so that s/he can access it later
+**Related Requirements:** 1.1.2.2
+**Designed by:**  Barış Can Esmer
+**Design date:**   02/04/2018
+**Executed by:**   
+**Execution date:**
+  
+**Preconditions:**  
+1. Freelancer user is logged in
+1. S/he comes across a project in the website
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  | |
+| 2 |  |  |  |  |  | |
+| 3 |  |  |  |  |  | |
+
+**Postconditions:**  
+1. Project is added to favorite list
+
+## Test Case 18
+**Test Case ID:**  18
+**Test Case Name:**  Freelancer rates a project  
+**Description:**    After completing a project, freelancer rates the project
+**Related Requirements:**    1.1.2.5
+**Designed by:**  Barış Can Esmer
+**Design date:**   02/04/2018
+**Executed by:**   
+**Execution date:**
+  
+**Preconditions:**  
+1. Freelancer is logged in
+1. Freelancer completed the project
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 |  |  |  |  |  | |
+| 2 |  |  |  |  |  | |
+| 3 |  |  |  |  |  | |
+
+**Postconditions:**  
+1. Rating of the project is stored
 
 ## Test Case Template
 **Test Case ID:**  
