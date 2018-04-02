@@ -447,6 +447,41 @@
 **Postconditions:**  
 1. Rating of the project is stored
 
+## Test Case #19
+**Test Case ID:** 19  
+**Test Case Name:** Payment Options   
+**Description:** Testing client is able to pay with numerous options (Credit Card for this test)   
+**Related Requirements:** [1.2.4.1](https://github.com/bounswe/bounswe2018group10/wiki/Project-Requirements#124-payment-requirements)   
+**Designed by:** [Emin Vergili](https://github.com/bounswe/bounswe2018group10/wiki/Muhammed-Emin-Vergili)         
+**Design date:** 01/04/2018  
+**Executed by:** -  
+**Execution date:** -
+  
+**Preconditions:**  
+1. The user is logged in.
+2. The user has created a project.
+3. The user has selected a bidder for the project.
+4. The user and the freelancer agreed upon advance payment amount and conditions.
+5. The user is on the payment page. 
+
+| Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
+| ----- |-------| ----- | --- | --- | --- | --- |
+| 1 | User enters payment amount | paymentAmount = 500 |  |  |  | |
+| 2 | User selects payment currency | paymentCurrency = "$" |  |  |  | |
+| 3 | User clicks 'Select Payment Button' | paymentOptions = ["BTC", "HoneyPoint", "Credit Card"] | The system shows a dropdown list that contains "paymentOptions" |  |  | |
+| 4 | User selects payment method | paymentMethod = "Credit Card" | The system shows 'Credit Card Info' section |  |  | |
+| 5 | User enters credit card information | cardNum = 1234123412341234, cardOwner = "John Doe", cardExpDate = "06-28" | The system makes 'Finish Payment Button' active if all the fields filled. |  |  | |
+| 6 | User clicks 'Finish Payment Button' | cardDataValid = True | The system checks if the entered info is valid and payment can be performable, if it is so the payment performed. |  |  | |
+| 7 | Check postcondition 1 |  |  |  |  | |
+| 8 | Check postcondition 2 | clientPaymentConfirm = True, freelancerPaymentConfirm = True | The system checks if both confirmations are done, if it is so the payment performed.  |  |  | |
+
+
+
+**Postconditions:**  
+1. Payment amount has drawn from the client account to the system payment pool.
+2. Payment amount has sent to freelancer account from the system payment pool.
+
+
 ## Test Case Template
 **Test Case ID:**  
 **Test Case Name:**    
