@@ -417,14 +417,12 @@
 
 | Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
 | ----- |-------| ----- | --- | --- | --- | --- |
-| 1 |  |  |  |  |  | |
-| 2 |  |  |  |  |  | |
-| 3 |  |  |  |  |  | |
+| 1 |  User clicks on *add to favorites* button|  | Project is added to favorites list |  |  | |
 
 **Postconditions:**  
-1. Project is added to favorite list
+1. Project is added to favorites list
 
-## Test Case 18
+## Test Case #18
 **Test Case ID:**  18
 **Test Case Name:**  Freelancer rates a project  
 **Description:**    After completing a project, freelancer rates the project
@@ -440,9 +438,8 @@
 
 | Step | Action | Test Data | Expected Result | Actual Result | Pass/Fail | Comment |
 | ----- |-------| ----- | --- | --- | --- | --- |
-| 1 |  |  |  |  |  | |
-| 2 |  |  |  |  |  | |
-| 3 |  |  |  |  |  | |
+| 1 | User choose rating between 1-5 | rating = 3  |  |  |  | |
+| 2 | User clicks on "save my rating" button |  | rating is saved |  |  | |
 
 **Postconditions:**  
 1. Rating of the project is stored
