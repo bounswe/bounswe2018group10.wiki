@@ -13,7 +13,7 @@
 + [x] Elifnaz Utkan
 + [x] Abdüssamet Koçak
 + [ ] Muhammed Emin Vergili
-+ [ ] Yaşar Alim Türkmen
++ [x] Yaşar Alim Türkmen
 
 ## Objectives: 
 + Preparing test cases is going to be discussed.
