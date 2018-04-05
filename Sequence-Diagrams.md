@@ -7,3 +7,7 @@
 ## Sequence Diagram For Registering
 
 ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/Register.png)
+
+## Create a Project
+
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/create-project-sequence-diagram.png)
