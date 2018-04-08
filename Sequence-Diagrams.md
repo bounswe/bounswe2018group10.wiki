@@ -22,3 +22,6 @@
 
 ## Search according to keyword
 ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/search%20keyword.png)
+
+## Recommend projects to a freelancer
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/recommendProjects.png)
