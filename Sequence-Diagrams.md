@@ -18,4 +18,4 @@
 
 ## Send Message
 
-![](https://github.com/bounswe/bounswe2018group10/commit/b7574b23c0a7dcc8b680c108d3ba33337207f0c6#diff-b28333bedc48e47aa40d082e4355597a)
+![](bounswe2018group10/resources/uml/send message.png)
