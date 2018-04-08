@@ -18,4 +18,4 @@
 
 ## Send Message
 
-![](bounswe2018group10/resources/uml/send message.png)
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/send%20message.png)
