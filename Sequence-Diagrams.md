@@ -11,3 +11,7 @@
 ## Create a Project
 
 ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/create-project-sequence-diagram.png)
+
+## Bid For Project
+
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/bid-for-project-sequence-diagram.png)
