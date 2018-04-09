@@ -25,3 +25,6 @@
 
 ## Recommend projects to a freelancer
 ![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/recommendProjects.png)
+
+## Report User Sequence Diagram
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/uml/report_user_seq_diag.png)
