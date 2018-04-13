@@ -48,6 +48,8 @@ It's the best for the team and the project to follow [Contribution Guideline](ht
 
 ## Twitter-API-Project links:
 * [BackStabbers](https://twitter-follower-app-352.herokuapp.com)
+* [What Happened?](https://twitter-what-happened.herokuapp.com/)
+* [Tweet Sentiment Analysis](http://twitter-sentiment.us-west-2.elasticbeanstalk.com/)
 
 ## Extra
 Here is a funny video for badgers from badgers.
