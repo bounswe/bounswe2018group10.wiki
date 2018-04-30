@@ -51,7 +51,7 @@ It's the best for the team and the project to follow [Contribution Guideline](ht
 * [BackStabbers](https://twitter-follower-app-352.herokuapp.com)
 * [What Happened?](https://twitter-what-happened.herokuapp.com/)
 * [Tweet Sentiment Analysis](http://twitter-sentiment.us-west-2.elasticbeanstalk.com/)
-* [Find Me A Job Twitter!](http://search-job-env.sfhu8nxszy.us-west-2.elasticbeanstalk.com/) (currently not available, will be fixed tonight)
+* [Find Me A Job Twitter!](https://findmeajobtwitter.herokuapp.com/) ([Readme](https://github.com/bounswe/bounswe2018group10/tree/develop/twitter-api/search-job))
 
 ## Extra
 Here is a funny video for badgers from badgers.
