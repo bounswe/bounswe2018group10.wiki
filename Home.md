@@ -50,7 +50,7 @@ It's the best for the team and the project to follow [Contribution Guideline](ht
 ## Twitter-API-Project links:
 * [BackStabbers](https://twitter-follower-app-352.herokuapp.com)
 * [What Happened?](https://twitter-what-happened.herokuapp.com/)
-* [Tweet Sentiment Analysis](http://twitter-sentiment.us-west-2.elasticbeanstalk.com/)
+* [Tweet Sentiment Analysis](https://evening-tundra-53532.herokuapp.com/)
 * [Find Me A Job Twitter!](https://findmeajobtwitter.herokuapp.com/) ([Readme](https://github.com/bounswe/bounswe2018group10/tree/develop/twitter-api/search-job))
 
 ## Extra
