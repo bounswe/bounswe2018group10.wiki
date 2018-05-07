@@ -48,11 +48,11 @@ This page is the general index of the group10's project and the team.
 It's the best for the team and the project to follow [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline) for further contributions.
 
 ## Twitter-API-Project links:
-* [BackStabbers](https://twitter-follower-app-352.herokuapp.com)
-* [What Happened?](https://twitter-what-happened.herokuapp.com/)
-* [Tweet Sentiment Analysis](https://evening-tundra-53532.herokuapp.com/)
+* [BackStabbers](https://twitter-follower-app-352.herokuapp.com) ([Readme](https://github.com/bounswe/bounswe2018group10/tree/develop/twitter-api/BackStabbers))
+* [What Happened?](https://twitter-what-happened.herokuapp.com/) ([Readme](https://github.com/bounswe/bounswe2018group10/tree/develop/twitter-api/what-happened-app))
+* [Tweet Sentiment Analysis](https://evening-tundra-53532.herokuapp.com/) ([Readme](https://github.com/bounswe/bounswe2018group10/tree/develop/twitter-api/SentimentAnalysis))
 * [Find Me A Job Twitter!](https://findmeajobtwitter.herokuapp.com/) ([Readme](https://github.com/bounswe/bounswe2018group10/tree/develop/twitter-api/search-job))
-* [Twitter Stream Map](https://twitter-stream-web.herokuapp.com/)
+* [Twitter Stream Map](https://twitter-stream-web.herokuapp.com/) ([Readme](https://github.com/bounswe/bounswe2018group10/tree/develop/twitter-api/twitter-stream-map))
 
 ## Extra
 Here is a funny video for badgers from badgers.
