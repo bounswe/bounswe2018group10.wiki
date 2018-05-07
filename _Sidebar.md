@@ -31,7 +31,7 @@
 * [Barış Can Esmer](https://github.com/bounswe/bounswe2018group10/wiki/Bar%C4%B1%C5%9F-Can-Esmer)
 * [Ahmet Faruk Çelimli](https://github.com/bounswe/bounswe2018group10/wiki/Ahmet-Faruk-%C3%87elimli)
 * [Baran Kılıç](https://github.com/bounswe/bounswe2018group10/wiki/Baran-K%C4%B1l%C4%B1%C3%A7)
-* [Semih Basrik](https://github.com/bounswe/bounswe2018group10/wiki/Semih-Basrik)
+* [Semih Basrık](https://github.com/bounswe/bounswe2018group10/wiki/Semih-Basrık)
 * [Canberk Yıldırım](https://github.com/bounswe/bounswe2018group10/wiki/Canberk-Yıldırım)
 * [Kaan Özgen](https://github.com/bounswe/bounswe2018group10/wiki/Kaan-Ozgen)
 * [Elifnaz Utkan](https://github.com/bounswe/bounswe2018group10/wiki/Elifnaz-Utkan)
