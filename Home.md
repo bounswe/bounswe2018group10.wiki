@@ -52,6 +52,7 @@ It's the best for the team and the project to follow [Contribution Guideline](ht
 * [What Happened?](https://twitter-what-happened.herokuapp.com/)
 * [Tweet Sentiment Analysis](https://evening-tundra-53532.herokuapp.com/)
 * [Find Me A Job Twitter!](https://findmeajobtwitter.herokuapp.com/) ([Readme](https://github.com/bounswe/bounswe2018group10/tree/develop/twitter-api/search-job))
+* [Twitter Stream Map](https://twitter-stream-web.herokuapp.com/)
 
 ## Extra
 Here is a funny video for badgers from badgers.
