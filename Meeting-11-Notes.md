@@ -22,3 +22,4 @@
 ## Outcomes:
 + Everybody who is responsible for the application will fix the link of that application if it is broken.
 + We decided to add readme files to the applications. 
++ We will update the wiki page by adding missing application links.
