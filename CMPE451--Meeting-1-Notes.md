@@ -1,4 +1,4 @@
-# CMPE452 Group 10 Meeting 1 Notes
+# CMPE451 Group 10 Meeting 1 Notes
 
 **Date:** 27/09/2018 17:00  
 **Location:** BM A3
