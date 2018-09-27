@@ -25,7 +25,7 @@
 * [Meeting #11](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-11-Notes)
 
 ## CMPE451 Meeting Notes
-* [Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-1-Notes)
+* [Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/CMPE451--Meeting-1-Notes)
 
 ## Contribution
 * [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline)
