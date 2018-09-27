@@ -23,11 +23,12 @@
 * [Meeting #9](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-9-Notes)
 * [Meeting #10](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-10-Notes)
 * [Meeting #11](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-11-Notes)
-## Contribution
-* [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline)
 
 ## CMPE451 Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/Meeting-1-Notes)
+
+## Contribution
+* [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline)
 
 ## Team Members
 * [Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)
