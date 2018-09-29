@@ -34,12 +34,18 @@
 * **1.1.2.9** Freelancers shall be able to bid for a project.
 
 #### 1.1.3 Client Requirements
-* **1.1.3.1** Clients shall be able to create project postings with a certain deadline, a list of tags, a budget range, and be presented a rich editor to fill in project details.
+* **1.1.3.1** Clients shall be able to create project postings.
+  * **1.1.3.1.1** Clients shall be able to set a deadline for their project postings.
+  * **1.1.3.1.2** Clients shall be able to add tags to their project postings.
+    * **1.1.3.1.2.1** Clients shall be able to choose tags from a searchable list of preexisting tags for their project postings.
+	* **1.1.3.1.2.1** Clients shall be able to add new (not used before) tags to their project postings.
+  * **1.1.3.1.3** Clients shall be able to choose a budget range for their project postings.
+  * **1.1.3.1.4** Clients shall be able to add project details to their postings using a rich text editor.
 * **1.1.3.2** Clients shall be able to propose a project to a certain freelancer.
-* **1.1.3.3** Clients shall be able to decide on any bid placed on the project they have created.
+* **1.1.3.3** Clients shall be able to decide on any bid placed on their project.
 * **1.1.3.4** Clients shall be able to list and unlist a project at any time.
 * **1.1.3.5** Clients shall be able to contract any freelancer who placed a bid on the project.
-* **1.1.3.6** During post creation, clients shall be able to add/remove tags from a searchable list, which includes a list of tag recommendation based on the project title.
+* **1.1.3.6** 
 * **1.1.3.7** Clients shall be able to pick a relevant budget range for the project from a certain list of options.
 
 #### 1.1.4 Feedback Requirements
