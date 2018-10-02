@@ -10,7 +10,6 @@
 * **Rating:** An action which is done by clients and freelancers in order to evaluate both sides of the project.
 * **Comment:** Comprehensive evaluation that is done by clients and freelancers in order to give an idea to other users in the system about the client and freelancer. 
 * **Profile Page:** A page that contains various information about a freelancer.
-* **Message System:** An embedded messaging mechanism allowing in site communication between client and freelancer.
 * **Tag:** User-defined string which can be used to identify project or search for semantically related projects.
 * **Contract:** A final agreement between the client and the freelancer after the client chooses a bid for the project. It demonstrates that the freelancer is still interested in the project.
 
@@ -18,8 +17,7 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 User Creation Requirements
-* **1.1.1.1** Users shall be given option to login using their accounts to other services e.g. Google, Facebook, Linkedin, Github, Behance.
-* **1.1.1.2** Users shall be asked to create an account, or login using 3rd party services only when they want to commit to creating a project posting.
+* **1.1.1.1** Users shall be asked to create an account only when they want to commit to creating a project posting.
 
 #### 1.1.2 Freelancer Requirements
 * **1.1.2.1** Freelancers shall be able to edit their profile page.
@@ -27,12 +25,10 @@
   * **1.1.2.1.2** Freelancers shall be able to choose the interest areas and tags they want to be notified of.
 *  **1.1.2.2** Freelancers shall be able to add a project to their favorites.
 *  **1.1.2.3** Freelancers shall be presented a list of recommended projects, actions of starred freelancers, clients and updates to starred tags.
-* **1.1.2.4** Freelancers shall be able to integrate their account on popular portfolio services to provide up-to-date information, including but not limited to Behance, Dribbble, Github, Linkedin.
-* **1.1.2.5** Freelancers shall be able to rate a project that they have completed.
-* **1.1.2.6** Freelancers shall be able to pin and remove previous contracts to their account.
-* **1.1.2.7** Freelancers shall be able to save and rerun a search query and shall be given an option to be notified of any new postings that correspond to said search.
-* **1.1.2.8** Freelancers shall be able to filter search results down to their certain categories, tags, and budget range.
-* **1.1.2.9** Freelancers shall be able to bid for a project.
+* **1.1.2.4** Freelancers shall be able to rate a project that they have completed.
+* **1.1.2.5** Freelancers shall be able to pin and remove previous contracts to their account.
+* **1.1.2.6** Freelancers shall be able to filter search results down to their certain categories, tags, and budget range.
+* **1.1.2.7** Freelancers shall be able to bid for a project.
 
 #### 1.1.3 Client Requirements
 * **1.1.3.1** Clients shall be able to create project postings.
@@ -49,27 +45,17 @@
 
 #### 1.1.4 Feedback Requirements
 * **1.1.4.1** Users shall be able to comment and post feedback on the project.
-  * **1.1.4.1.1** Clients shall be able to post feedback using 5-star rating for several categories, such as process, and product, also a text input for detailed elaboration.
-  * **1.1.4.1.2** Freelancers shall be able to post feedback using 5-star rating for payment, communication, project specifications/description.
+  * **1.1.4.1.1** Clients shall be able to post feedback for several categories, such as process, and product, also a text input for detailed elaboration.
+  * **1.1.4.1.2** Freelancers shall be able to post feedback for payment, communication, project specifications/description.
 
 
 
 #### 1.1.5 User Profile Requirements
 * **1.1.5.1** Users shall be able to view public profiles of other freelancers and clients.
 * **1.1.5.2** Users shall be able to pin feedbacks to top of their profile.
-* **1.1.5.3** Users shall be able to see recommended projects on their profile depending on their preferences.
-* **1.1.5.4** Users shall be able to enable notifications through e-mail to get notified of messages and actions related to them.
-* **1.1.5.5** Users shall be provided a way of account recovery option in case they lose access to their account.
+* **1.1.5.3** Users shall be able to enable notifications through e-mail to get notified of messages and actions related to them.
+* **1.1.5.4** Users shall be provided a way of account recovery option in case they lose access to their account.
 
-
-#### 1.1.6 Messaging Requirements
-* **1.1.6.1** A client and a freelancer shall be able to communicate with each other through message system once a bid is accepted on the project.
-* **1.1.6.2** Once the project is archived message system shall be disabled for that project until the client wants to reopen the project for further tasks.
-
-#### 1.1.7 Search Requirements
-* **1.1.7.1** Search engine shall support both basic text and semantic search using the keywords user has typed in.
-* **1.1.7.2** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
-* **1.1.7.3** Search result page URL shall be shareable and recreateable across sessions and shall include the search term, and any filtering criteria that is necessary to rebuild the results page without exposing user details.
 
 ### 1.2 System Requirements
 
@@ -83,7 +69,6 @@
 * **1.2.2.2** The system shall notify the users upon a change in the post details.
 * **1.2.2.3** In case of a change to post details, the post shall be suspended temporarily and be put in moderation queue to confirm the change.
 
-
 #### 1.2.3 Recommendation Engine Requirements
 * **1.2.3.1** Freelancers shall be given a recommendation of project postings that are related to their previous jobs, fields, interests and tags they prefer.
 * **1.2.3.2** Clients shall be suggested of top and rising freelancers that may be interested in their posting.
@@ -93,6 +78,11 @@
 * **1.2.4.1** The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.
 * **1.2.4.2** A variety of payment options shall be offered to the client, including but not limited to credit cards, cryptocurrencies, and an in-house currency.
 * **1.2.4.3** An in-house currency shall be implemented for certain operations such as promoting posts, profiles and account upgrades for certain premium features.
+
+#### 1.2.5 Search Requirements
+* **1.1.5.1** Search engine shall support both basic text and semantic search using the keywords user has typed in.
+* **1.1.5.2** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
+
 
 ## 2. Nonfunctional Requirements
 ### 2.1. Security Requirements
