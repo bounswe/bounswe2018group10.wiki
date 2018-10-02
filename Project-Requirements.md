@@ -11,7 +11,8 @@
 * **Comment:** Comprehensive evaluation that is done by clients and freelancers in order to give an idea to other users in the system about the client and freelancer. 
 * **Profile Page:** A page that contains various information about a freelancer.
 * **Message System:** An embedded messaging mechanism allowing in site communication between client and freelancer.
-* **Tag:** User-defined string which can be used to identify project or search for semantically related projects
+* **Tag:** User-defined string which can be used to identify project or search for semantically related projects.
+* **Contract:** A final agreement between the client and the freelancer after the client chooses a bid for the project. It demonstrates that the freelancer is still interested in the project.
 
 ## 1. Functional Requirements
 ### 1.1 User Requirements
