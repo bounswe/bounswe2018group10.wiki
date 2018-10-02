@@ -59,9 +59,8 @@
 * **1.1.5.1** Users shall be able to view public profiles of other freelancers and clients.
 * **1.1.5.2** Users shall be able to pin feedbacks to top of their profile.
 * **1.1.5.3** Users shall be able to see recommended projects on their profile depending on their preferences.
-* **1.1.5.4** Users shall be able to enable notifications on multiple channels to get notified of messages and actions related to them.
-* **1.1.5.5** Users shall be provided a selection of account recovery options in case they lose access to their account.
-* **1.1.5.6** Users shall use 2-Factor Authentication to prevent spoofing.
+* **1.1.5.4** Users shall be able to enable notifications through e-mail to get notified of messages and actions related to them.
+* **1.1.5.5** Users shall be provided a way of account recovery option in case they lose access to their account.
 
 
 #### 1.1.6 Messaging Requirements
