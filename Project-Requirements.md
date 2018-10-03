@@ -109,7 +109,7 @@
 * **2.6.1** The system shall comply with [W3C Open Annotation Standards][2].
 
 ### 2.7. Availability Requirements 
-* **2.7.1** The system shall be correspond with Android 5.0 or upper versions (70% of android devices can be included).
+* **2.7.1** The Android application shall support Android 5.0 or upper versions (70% of android devices can be included).
 * **2.7.2** The system shall have a web application which supports the latest version of web browsers.
 
 
