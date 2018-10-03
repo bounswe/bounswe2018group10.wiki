@@ -57,6 +57,9 @@
 * **1.1.5.3** Users shall be able to enable notifications through e-mail to get notified of messages and actions related to them.
 * **1.1.5.4** Users shall be provided a way of account recovery option in case they lose access to their account.
 
+#### 1.1.6 Annotation Requirements
+* **1.1.6.1** Users shall be able to annotate text.
+* **1.1.6.2** Users shall be able to annotate images.
 
 ### 1.2 System Requirements
 
