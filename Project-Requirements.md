@@ -16,8 +16,9 @@
 ## 1. Functional Requirements
 ### 1.1 User Requirements
 
-#### 1.1.1 User Creation Requirements
-* **1.1.1.1** Users shall be asked to create an account only when they want to commit to creating a project posting.
+#### 1.1.1 Login/Sign up Requirements
+* **1.1.1.1** Users shall be able to sign up.
+* **1.1.1.2** Registered users shall be able to login.
 
 #### 1.1.2 Freelancer Requirements
 * **1.1.2.1** Freelancers shall be able to edit their profile page.
@@ -82,6 +83,10 @@
 #### 1.2.5 Search Requirements
 * **1.1.5.1** Search engine shall support both basic text and semantic search using the keywords user has typed in.
 * **1.1.5.2** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
+
+#### 1.2.6 User Creation Requirements
+* **1.2.6.1** The system shall suggest user to create an account only when they want to commit to creating a project posting.
+
 
 
 ## 2. Nonfunctional Requirements
