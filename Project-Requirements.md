@@ -91,7 +91,7 @@
 
 ## 2. Nonfunctional Requirements
 ### 2.1. Security Requirements
-* **2.1.1** A user shall be able to choose to login using accounts they own to popular services, such as Google, Facebook, Linkedin, Github, Behance.
+* **2.1.1** The passwords stored in the database of the system shall be encrypted.
 
 ### 2.2. Reliability Requirements
 * **2.2.1** The service shall be implemented with scalability in mind. It shall be able to gracefully handle bursts of user activity using horizontal scaling.
