@@ -17,3 +17,14 @@ He has a brilliant idea that can help him to make millions. The only missing thi
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/annotation_scenario/scenario2.png?raw=true">
 
 Ali posts his project to our freelancer platform. After that he realizes he can annotate skill tags to certain parts of his project description. So Ali adds Bootstrap, Django and React.js tags to paragraph which he explains the website. He also adds Android and IOS Development tags to paragraph which he explains the mobile applications. Now he is waiting bids of the freelancers. 
+
+# Scenario #3
+
+<img align="right" height="400"
+src="https://github.com/bounswe/bounswe2018group10/blob/develop/resources/annotation_scenario/scenario3.png">
+
+Marissa is a freelancer. She has a very successful career in business life. Nowadays she wants to join some software related projects just for fun.
+
+When she created her freelancer profile in our platform, she also added her resume. In this way her possible clients can see her work experience and skills in detail. 
+
+After a while, clients who reviewed her resume, chose various parts of her resume and asked questions, made comments and added some extra information. These extras can be seen when a reader brings his or her cursor over the area which is selected by previous readers.
