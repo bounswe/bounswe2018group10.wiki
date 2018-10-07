@@ -2,7 +2,7 @@
 
 Halil is a local distributor in Istanbul. He imports hardware parts and sells them in the domestic market. His company has a catalog of the available parts in the company web page. 
 
-The company that Halil imported parts from produced new models this year. The details of the parts are available on the web page of the producer. Halil wants to add the information of these new models to his website. However, there are many new parts and adding their information manually will take too much time. He starts to think about the alternative ways to do this job.
+The company that Halil imported parts from produced new models this year. The details of the parts are available on the web page of the producer. Halil wants to add the information of these new models to his website. However, there are many new parts and adding their information manually will take too much time. He wants to automate this process. 
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/annotation_scenario/scenario1.png?raw=true">
 
