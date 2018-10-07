@@ -6,4 +6,4 @@ The company that Halil imported parts from produced new models this year. The de
 
 <img align="right" width="300" src="https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/annotation_scenario/scenario1.png?raw=true">
 
-Halil finds freelancer platform on the web. He signs up for the freelancer platform. He creates a new project and explains the job. He needs the details of the parts to be taken from the producer web page and added to his company's catalog. He adds an image of the producer web page that gives some information about a part. He annotates the image and marks the details that he wants to be extracted. He starts to wait for the bids of the freelancers.
+Halil finds our freelancer platform on the web. He signs up for the freelancer platform. He creates a new project and explains the job. He needs the details of the parts to be taken from the producer web page and added to his company's catalog. He adds an image of the producer web page that gives some information about a part. He annotates the image and marks the details that he wants to be extracted. He starts to wait for the bids of the freelancers.
