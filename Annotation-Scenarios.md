@@ -12,8 +12,8 @@ Halil finds our freelancer platform on the web. He signs up for the freelancer p
 
 Ali is a classic person. His goal is being rich in a short amount of time without making much effort.
 
-He has a brilliant idea that can help him to make millions. The only missing thing is creating the platform in his mind. He needs a website, an android app and an IOS app. He wants to give all these jobs to one person or team in order to avoid possible conflicts and excessive need of documentation in backend. However drawing attention of people with these skills is hard. 
+He has a brilliant idea that can help him to make millions. The only missing thing is creating the platform in his mind. He needs a website, an android app and an IOS app. He wants to give all these jobs to one person or team in order to avoid possible conflicts and excessive need of documentation in backend. 
 
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2018group10/develop/resources/annotation_scenario/scenario2.png?raw=true">
 
-Fortunately our freelancer platform has a tag system which customers can use to describe the skills they need regarding their project. So Ali chooses Bootstrap, Django, React.js, Android and IOS Development tags, describes his project and posts it. Now he is waiting bids of the freelancers. 
+Ali posts his project to our freelancer platform. After that he realizes he can annotate skill tags to certain parts of his project description. So Ali adds Bootstrap, Django and React.js tags to paragraph which he explains the website. He also adds Android and IOS Development tags to paragraph which he explains the mobile applications. Now he is waiting bids of the freelancers. 
