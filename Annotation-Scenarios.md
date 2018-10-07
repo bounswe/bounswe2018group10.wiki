@@ -10,7 +10,7 @@ Halil finds our freelancer platform on the web. He signs up for the freelancer p
 
 # Scenario #2
 
-Ali is a classic person. He imagines being rich is a short amount of time without making much effort.
+Ali is a classic person. His goal is being rich in a short amount of time without making much effort.
 
 He has a brilliant idea that can help him to make millions. The only missing thing is creating the platform in his mind. He needs a website, an android app and an IOS app. He wants to give all these jobs to one person or team in order to avoid possible conflicts and excessive need of documentation in backend. However drawing attention of people with these skills is hard. 
 
