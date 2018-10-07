@@ -5,6 +5,7 @@
 * [Class Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Class-Diagrams)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Sequence-Diagrams)
 * [Test Cases](https://github.com/bounswe/bounswe2018group10/wiki/Test-Cases)
+* [Annotation Scenarios](https://github.com/bounswe/bounswe2018group10/wiki/Annotation-Scenarios)
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
