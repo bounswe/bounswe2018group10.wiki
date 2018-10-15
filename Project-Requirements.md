@@ -12,43 +12,45 @@
 * **Profile Page:** A page that contains various information about a freelancer.
 * **Tag:** User-defined string which can be used to identify project or search for semantically related projects.
 * **Contract:** A final agreement between the client and the freelancer after the client chooses a bid for the project. It demonstrates that the freelancer is still interested in the project.
+* **Default Profile Segments:** Profile parts a freelancer can change. These parts are name, image and introduction letter.
 
 ## 1. Functional Requirements
 ### 1.1 User Requirements
 
 #### 1.1.1 Login/Sign up Requirements
-* **1.1.1.1** Users shall be able to sign up.
-* **1.1.1.2** Registered users shall be able to login.
+* **1.1.1.1** Users shall be able to sign up with their email, name and password.
+* **1.1.1.2** Registered users shall be able to login with their email and password.
 
 #### 1.1.2 Freelancer Requirements
 * **1.1.2.1** Freelancers shall be able to edit their profile page.
   * **1.1.2.1.1** Freelancers shall be able to add and remove default profile segments.
   * **1.1.2.1.2** Freelancers shall be able to choose the interest areas and tags they want to be notified of.
 *  **1.1.2.2** Freelancers shall be able to add a project to their favorites.
-*  **1.1.2.3** Freelancers shall be presented a list of recommended projects, actions of starred freelancers, clients and updates to starred tags.
-* **1.1.2.4** Freelancers shall be able to rate a project that they have completed.
-* **1.1.2.5** Freelancers shall be able to pin and remove previous contracts to their account.
-* **1.1.2.6** Freelancers shall be able to filter search results down to their certain categories, tags, and budget range.
-* **1.1.2.7** Freelancers shall be able to bid for a project.
+* **1.1.2.3** Freelancers shall be able to rate a project that they have completed.
+* **1.1.2.4** Freelancers shall be able to pin and remove previous contracts to their account.
+* **1.1.2.5** Freelancers shall be able to filter search results down to their certain categories, tags, and budget range.
+* **1.1.2.6** Freelancers shall be able to bid for a project.
+* **1.1.2.7** Freelancers shall be able to inform clients about project completion by using messaging service.
+* **1.1.2.8** Freelancers shall be able to upload their works to system.
 
 #### 1.1.3 Client Requirements
 * **1.1.3.1** Clients shall be able to create project postings.
   * **1.1.3.1.1** Clients shall be able to set a deadline for their project postings.
   * **1.1.3.1.2** Clients shall be able to add tags to their project postings.
-    * **1.1.3.1.2.1** Clients shall be able to choose tags from a searchable list of preexisting tags for their project postings.
-	* **1.1.3.1.2.1** Clients shall be able to add new (not used before) tags to their project postings.
+    * **1.1.3.1.2.1** Clients shall be able to choose tags from a searchable list of preexisting tags and create new tags(not used before) for their project postings.
   * **1.1.3.1.3** Clients shall be able to choose a budget range for their project postings.
   * **1.1.3.1.4** Clients shall be able to add project details to their postings using a rich text editor.
 * **1.1.3.2** Clients shall be able to propose a project to a certain freelancer.
 * **1.1.3.3** Clients shall be able to decide on any bid placed on their project.
-* **1.1.3.4** Clients shall be able to list and unlist a project at any time.
+* **1.1.3.4** Clients shall be able to delete a project.
 * **1.1.3.5** Clients shall be able to contract any freelancer who placed a bid on the project.
+* **1.1.3.6** Clients shall be able to cancel a contract if freelancer misses the deadline.
 
 #### 1.1.4 Feedback Requirements
 * **1.1.4.1** Users shall be able to comment and post feedback on the project.
-  * **1.1.4.1.1** Clients shall be able to post feedback for several categories, such as process, and product, also a text input for detailed elaboration.
+  * **1.1.4.1.1** Clients shall be able to post feedback for working process, final product and also a text input for detailed elaboration.
   * **1.1.4.1.2** Freelancers shall be able to post feedback for payment, communication, project specifications/description.
-
+* **1.1.4.2** Users shall be able to rate and comment about users they worked with.
 
 
 #### 1.1.5 User Profile Requirements
@@ -60,35 +62,30 @@
 #### 1.1.6 Annotation Requirements
 * **1.1.6.1** Users shall be able to annotate the text in the project description.
 * **1.1.6.2** Users shall be able to annotate the images in the project description.
+* **1.1.6.3** Owner user of an annotation shall be able to edit or delete his/her annotation.
 
 ### 1.2 System Requirements
 
-#### 1.2.1 Project Post Requirements
-* **1.2.1.1** To reduce low-effort postings and spams entered title shall be compared against spam-like entries and a tooltip with a number of better suggestions shall be presented to the client.
-* **1.2.1.2** While viewing the posting details, the freelancers shall be notified of any change, and any action that requires complete knowledge of the project shall be disabled.
-* **1.2.1.3** A posting shall include a button to notify moderators of irrelevant, false content or malicious intent.
+#### 1.2.1 Bidding Requirements
+* **1.2.1.1** Given bids to a project with their amounts and given dates shall not be visible to any user except the client.
+* **1.2.1.2** The system shall notify the users upon a change in the post details.
+* **1.2.1.3** In case of a change to post details, the post shall be suspended temporarily and be put in moderation queue to confirm the change.
 
-#### 1.2.2 Bidding Requirements
-* **1.2.2.1** Previous bids with their amounts and dates shall not be visible to public.
-* **1.2.2.2** The system shall notify the users upon a change in the post details.
-* **1.2.2.3** In case of a change to post details, the post shall be suspended temporarily and be put in moderation queue to confirm the change.
+#### 1.2.2 Recommendation Engine Requirements
+* **1.2.2.1** Freelancers shall be given a recommendation of project postings that are related to their previous jobs, fields, interests and tags they prefer.
+* **1.2.2.2** Clients shall be suggested of top and rising freelancers that may be interested in their posting.
+* **1.2.2.3** During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
 
-#### 1.2.3 Recommendation Engine Requirements
-* **1.2.3.1** Freelancers shall be given a recommendation of project postings that are related to their previous jobs, fields, interests and tags they prefer.
-* **1.2.3.2** Clients shall be suggested of top and rising freelancers that may be interested in their posting.
-* **1.2.3.3** During project posting creation, a list of successfully completed projects of similar topics shall be presented to the user to help them better specify the scope of the project.
+#### 1.2.3 Payment Requirements
+* **1.2.3.1** The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.
+* **1.2.3.2** Client shall not be able to contract with a freelancer if he/she doesn't have enough cash in his/her account.
 
-#### 1.2.4 Payment Requirements
-* **1.2.4.1** The advance payment that the client promises shall be withdrawn from their account and be held until both parties agree that the conditions to said payment is met.
-* **1.2.4.2** A variety of payment options shall be offered to the client, including but not limited to credit cards, cryptocurrencies, and an in-house currency.
-* **1.2.4.3** An in-house currency shall be implemented for certain operations such as promoting posts, profiles and account upgrades for certain premium features.
+#### 1.2.4 Search Requirements
+* **1.1.4.1** The system shall support both basic text and semantic search using the keywords user has typed in.
+* **1.1.4.2** The system shall provide filtering mechanism by considering the title and description of the contents.
 
-#### 1.2.5 Search Requirements
-* **1.1.5.1** Search engine shall support both basic text and semantic search using the keywords user has typed in.
-* **1.1.5.2** The search engine shall provide filtering mechanism by considering the title, description etc. of the contents.
-
-#### 1.2.6 User Creation Requirements
-* **1.2.6.1** The system shall suggest user to create an account only when they want to commit to creating a project posting.
+#### 1.2.5 User Creation Requirements
+* **1.2.5.1** The system shall suggest user to create an account only when they want to commit to creating a project posting.
 
 
 
