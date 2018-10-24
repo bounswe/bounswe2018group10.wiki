@@ -1,4 +1,4 @@
-# CMPE451 Group 10 Meeting 3 Notes
+# CMPE451 Group 10 Meeting 2 Notes
 
 **Date:** 11/10/2018 17:00  
 **Location:** BM A6
