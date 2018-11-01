@@ -1,0 +1,1 @@
+Milestone report can be accessed <a href="https://github.com/bounswe/bounswe2018group10/blob/develop/resources/CmpE%20451%20Fall%202018%20Milestone1.pdf"> here </a>
