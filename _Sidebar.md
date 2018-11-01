@@ -6,6 +6,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2018group10/wiki/Sequence-Diagrams)
 * [Test Cases](https://github.com/bounswe/bounswe2018group10/wiki/Test-Cases)
 * [Annotation Scenarios](https://github.com/bounswe/bounswe2018group10/wiki/Annotation-Scenarios)
+* [Milestone Report 1](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/CmpE%20451%20Fall%202018%20Milestone1.pdf)
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
