@@ -50,6 +50,7 @@ This page is the general index of the group10's project and the team.
 ## CMPE451 Meeting Notes
 + [27/09/2018 - Meeting #1](https://github.com/bounswe/bounswe2018group10/wiki/CMPE451--Meeting-1-Notes)
 + [11/10/2018 - Meeting #2](https://github.com/bounswe/bounswe2018group10/wiki/CMPE451-Meeting-2-Notes)
++ [21/11/2018 - Meeting #3](https://github.com/bounswe/bounswe2018group10/wiki/CMPE451-Meeting-3-Notes)
 
 ## Contribution
 It's the best for the team and the project to follow [Contribution Guideline](https://github.com/bounswe/bounswe2018group10/wiki/Contribution-Guideline) for further contributions.
