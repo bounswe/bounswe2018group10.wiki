@@ -12,5 +12,6 @@ I am a senior computer engineering student at Boğaziçi University double major
 * Bağlama - (Musical Instrument)
 
 ## Contact Info
+* [My Personal Website](http://www.esmerbaris.com)
 * [baris.esmer@boun.edu.tr](mailto:baris.esmer@boun.edu.tr)
 * [Github Profile](https://github.com/barisesmer)
