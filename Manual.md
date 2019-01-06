@@ -71,17 +71,9 @@ python manage.py runserver
 <i> If you have both 2nd and 3rd version of python in your computer, you should use ```pip3``` and ```python3``` commands all the time. However if you download in virtual environment using python and pip is fine. But be careful, you should still use ```pip3``` for installing virtualenv. </i>
 
 ### FRONTEND
-* **1.** The requirements for backend are listed below:<br/>
-`{
-  "name": "frontend",
-  "version": "0.1.0",
-  "private": true,
-  "scripts": {
-    "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
-    "lint": "vue-cli-service lint"
-  },
-  "dependencies": {
+* **1.** The npm requirements for frontend are listed below:<br/>
+```json
+"dependencies": {
     "@fortawesome/fontawesome-svg-core": "^1.2.12",
     "@fortawesome/free-solid-svg-icons": "^5.6.3",
     "@fortawesome/vue-fontawesome": "^0.1.4",
@@ -96,43 +88,8 @@ python manage.py runserver
     "vue-router": "^3.0.2",
     "vue2-editor": "^2.6.6",
     "vue2-google-maps": "^0.10.5"
-  },
-  "devDependencies": {
-    "@babel/polyfill": "^7.2.5",
-    "@voerro/vue-tagsinput": "^1.11.1",
-    "@vue/cli-plugin-babel": "^3.2.2",
-    "@vue/cli-plugin-eslint": "^3.2.2",
-    "@vue/cli-service": "^3.2.2",
-    "vue-cli-plugin-bootstrap-vue": "^0.1.0",
-    "vue-cli-plugin-fontawesome": "^0.1.0",
-    "vue-cli-plugin-route": "0.0.7",
-    "vue-template-compiler": "^2.5.21"
-  },
-  "eslintConfig": {
-    "root": true,
-    "env": {
-      "node": true
-    },
-    "extends": [
-      "plugin:vue/essential",
-      "eslint:recommended"
-    ],
-    "rules": {},
-    "parserOptions": {
-      "parser": "babel-eslint"
-    }
-  },
-  "postcss": {
-    "plugins": {
-      "autoprefixer": {}
-    }
-  },
-  "browserslist": [
-    "> 1%",
-    "last 2 versions",
-    "not ie <= 8"
-  ]
-}`
+}
+```
 * **2.** To install frontend, you should run the following commands:
 #### Project setup
 ```
