@@ -20,3 +20,8 @@
     * **7.1.1**  When freelancer clicked on the bid for project button, there is a new part on the page appears. Freelancer can describe the details of his/her bids and milestones.
   * **7.2** Freelancer can click on all project button and can see all projects in the system.
     * **7.2.1** When freelancer clicked on this button, he/she can see all projects in the system. Moreover freelancer can filter projects according to their price and sort them according to their price, deadline and publishing date.
+* **8.** When a client and a freelancer are agreed on a project they can see the progression page.
+* **9.** Users can deposit money to their wallet by clicking the settings button at the navigation bar.
+* **10.** Users can use search box and semantic search box to get related results about their search.
+* **11.** Users can switch between their client and freelancer profile by clicking the client/freelancer buttons at the navigation bar.
+* **12.** Users can log out from the system by clicking the rightmost symbol at the navigation bar.
