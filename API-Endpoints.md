@@ -1,5 +1,8 @@
 # API ENDPOINTS
-The aim of this text showing readers to our api endpoints. When you enter these urls you will see a nice interface that helps you to understand what to send, which fields are necessary or which fields are optional. Therefore we didn't explicitly explain request and response format in this text. There are complex filtering APIs in our backend. They allow so many different query types so it isn't feasible to write all of them here. We strongly recommend to use backend interface to see full functionality.
+The aim of this text showing readers to our api endpoints. When you enter these urls you will see a nice interface that helps you to understand what to send, which fields are necessary or which fields are optional. Therefore we didn't explicitly explain request and response format in this text. There are complex filtering APIs in our backend. They allow so many different query types so it isn't feasible to write all of them here. We strongly recommend to use backend interface to see full functionality. We added some screenshots from our backend interface below.
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/user.png)
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/project.png)
+![](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/filtering.png)
 ## USER
 ### REGISTER
 `GET /api/v1/user/register/` <br/>
