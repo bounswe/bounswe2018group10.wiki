@@ -25,3 +25,132 @@
 * **10.** Users can use search box and semantic search box to get related results about their search.
 * **11.** Users can switch between their client and freelancer profile by clicking the client/freelancer buttons at the navigation bar.
 * **12.** Users can log out from the system by clicking the rightmost symbol at the navigation bar.
+
+
+## SYSTEM MANUAL
+### BACKEND
+* **1.** The requirements for backend are listed below:<br/>
+`Django==2.1.2`<br/>
+`django-cors-headers==2.4.0`<br/>
+`django-filter==2.0.0`<br/>
+`djangorestframework==3.8.2`<br/>
+`Pillow==5.3.0`<br/>
+`pytz==2018.5`<br/>
+* **2.** To install backend, you should run the following commands:
+#### Enter correct directory
+```
+cd bounswe2018group10/application/backend
+```
+#### Create a virtual environment*
+```
+virtualenv myvenv
+```
+#### Activate virtual environment
+```
+source myvenv/bin/activate
+```
+#### Enter project directory
+```
+cd freelancer-project
+```
+#### Install requirements
+```
+pip install -r requirements.txt
+```
+#### Create an empty database
+```
+python manage.py migrate
+```
+#### Run server
+```
+python manage.py runserver
+```
+<p>You can access the server via http://localhost:8000/</p>
+#### Important Notes
+<i>Creating a virtual environment isn't mandatory but it is highly recommended. If you don't have it on your computer, you can download it with ```pip install virtualenv``` command. If you don't use just skip 2nd and 3rd steps.</i>
+<i> If you have both 2nd and 3rd version of python in your computer, you should use ```pip3``` and ```python3``` commands all the time. However if you download in virtual environment using python and pip is fine. But be careful, you should still use ```pip3``` for installing virtualenv. </i>
+
+### FRONTEND
+* **1.** The requirements for backend are listed below:<br/>
+`{
+  "name": "frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "^1.2.12",
+    "@fortawesome/free-solid-svg-icons": "^5.6.3",
+    "@fortawesome/vue-fontawesome": "^0.1.4",
+    "axios": "^0.18.0",
+    "bootstrap-vue": "^2.0.0-rc.11",
+    "croppr": "^2.3.1",
+    "lodash.debounce": "^4.0.8",
+    "v-calendar": "^0.9.7",
+    "vue": "^2.5.21",
+    "vue-awesome-swiper": "^3.1.3",
+    "vue-moment": "^4.0.0",
+    "vue-router": "^3.0.2",
+    "vue2-editor": "^2.6.6",
+    "vue2-google-maps": "^0.10.5"
+  },
+  "devDependencies": {
+    "@babel/polyfill": "^7.2.5",
+    "@voerro/vue-tagsinput": "^1.11.1",
+    "@vue/cli-plugin-babel": "^3.2.2",
+    "@vue/cli-plugin-eslint": "^3.2.2",
+    "@vue/cli-service": "^3.2.2",
+    "vue-cli-plugin-bootstrap-vue": "^0.1.0",
+    "vue-cli-plugin-fontawesome": "^0.1.0",
+    "vue-cli-plugin-route": "0.0.7",
+    "vue-template-compiler": "^2.5.21"
+  },
+  "eslintConfig": {
+    "root": true,
+    "env": {
+      "node": true
+    },
+    "extends": [
+      "plugin:vue/essential",
+      "eslint:recommended"
+    ],
+    "rules": {},
+    "parserOptions": {
+      "parser": "babel-eslint"
+    }
+  },
+  "postcss": {
+    "plugins": {
+      "autoprefixer": {}
+    }
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not ie <= 8"
+  ]
+}`
+* **2.** To install frontend, you should run the following commands:
+#### Project setup
+```
+npm install
+```
+#### Compiles and hot-reloads for development
+```
+npm run serve
+```
+#### Compiles and minifies for production
+```
+npm run build
+```
+#### Run your tests
+```
+npm run test
+```
+#### Lints and fixes files
+```
+npm run lint
+```
