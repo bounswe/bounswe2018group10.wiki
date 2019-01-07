@@ -11,6 +11,7 @@
 * [Manual](https://github.com/bounswe/bounswe2018group10/wiki/Manual)
 * [Milestone Report 1](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/CmpE%20451%20Fall%202018%20Milestone1.pdf)
 * [Milestone Report 2](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/CmpE%20451%20Fall%202018%202nd%20Milestone.pdf)
+* [Final Milestone Report](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/CmpE%20451%20Fall%202018%20Final%20Milestone.pdf)
 
 ## Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2018group10/wiki/Communication-Plan)
