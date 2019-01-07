@@ -15,6 +15,7 @@ This page is the general index of the group10's project and the team.
 * [Manual](https://github.com/bounswe/bounswe2018group10/wiki/Manual)
 * [Milestone Report 1](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/CmpE%20451%20Fall%202018%20Milestone1.pdf)
 * [Milestone Report 2](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/CmpE%20451%20Fall%202018%202nd%20Milestone.pdf)
+* [Final Milestone Report](https://github.com/bounswe/bounswe2018group10/blob/develop/resources/CmpE%20451%20Fall%202018%20Final%20Milestone.pdf)
 
 ## Team Members
 + ~~[Halil Çetiner](https://github.com/bounswe/bounswe2018group10/wiki/Halil-%C3%87etiner)~~
